@@ -8,109 +8,105 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  /* Tokens tomados del look & feel User First (propuesta Trafalgar) */
+  /* Tokens del look & feel User First (propuesta Trafalgar): escala tipográfica contenida, mínimo 16px */
   :root{
     --bg:#F5F4F1; --card:#FFFFFF; --bg3:#EDECEA;
     --border:rgba(0,0,0,.07); --border2:rgba(0,0,0,.13);
     --ink:#111111; --muted:#555555; --subtle:#888888;
-    --accent:#E02020; --green:#1A9148; --amber:#C97000; --blue:#1B6FD8; --purple:#6040CC;
+    --accent:#E02020; --green:#1A9148; --amber:#C97000; --blue:#1B6FD8;
     --font:'Fira Sans',system-ui,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%;background:#d9d8d4;font-family:var(--font);color:var(--ink);-webkit-font-smoothing:antialiased}
   #viewport{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden}
   #deck{width:1280px;height:720px;position:relative;transform-origin:center;flex:none}
-  .slide{position:absolute;inset:0;background:var(--bg);display:none;overflow:hidden;padding:44px 64px 0}
+  .slide{position:absolute;inset:0;background:var(--bg);display:none;overflow:hidden;padding:36px 56px 0}
   .slide.on{display:block}
+  svg text{font-family:var(--font)}
 
-  .top{display:flex;justify-content:space-between;align-items:center;height:36px}
-  .top img{height:30px}
-  .lab{font-size:18px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--subtle)}
-  .foot{position:absolute;left:64px;right:64px;bottom:24px;display:flex;justify-content:space-between;font-size:16px;color:var(--subtle)}
-  h1{font-size:76px;line-height:1.04;font-weight:800;letter-spacing:-.02em}
-  h2{font-size:52px;line-height:1.05;font-weight:700;letter-spacing:-.015em}
+  .top{display:flex;justify-content:space-between;align-items:center;height:30px}
+  .top img{height:26px}
+  .lab{font-size:16px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--subtle)}
+  .foot{position:absolute;left:56px;right:56px;bottom:22px;display:flex;justify-content:space-between;font-size:16px;color:var(--subtle)}
+  h1{font-size:50px;line-height:1.08;font-weight:800;letter-spacing:-.02em}
+  h2{font-size:36px;line-height:1.1;font-weight:700;letter-spacing:-.01em}
   .red{color:var(--accent)}
-  .card{background:var(--card);border:1px solid var(--border);border-radius:16px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px}
+  .split{display:grid;grid-template-columns:560px 1fr;gap:40px;margin-top:26px;height:540px}
+  .ill{display:grid;place-items:center;padding:16px}
+  .ill svg{width:100%;height:100%}
+
+  /* texto */
+  .ctx{margin-top:12px;font-size:18px;color:var(--muted);line-height:1.4}
+  .ctx b{color:var(--ink);font-weight:600}
+  .hd{display:flex;align-items:center;gap:16px}
+  .num{width:52px;height:52px;border-radius:12px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:28px;font-weight:800;flex:none}
+  .meta{display:flex;gap:12px;align-items:stretch;margin-top:22px}
+  .tile{padding:12px 18px;flex:1}
+  .tile small{display:block;font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--subtle);font-weight:500}
+  .tile b{font-size:28px;font-weight:700;line-height:1.2}
+  .tile b.red{color:var(--accent)}
+  .sec{font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--subtle);font-weight:600;margin:26px 0 10px}
+  .li{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:500;padding:9px 0;border-bottom:1px solid var(--border)}
+  .li:last-child{border:0}
+  .li i{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  .pills{display:flex;flex-wrap:wrap;gap:8px}
+  .pill{background:var(--ink);color:#fff;border-radius:999px;padding:7px 16px;font-size:16px;font-weight:500}
+  .pill::before{content:"✓";margin-right:8px;color:#ff7a7a}
 
   /* portada */
-  .cover h1{margin-top:130px;max-width:1000px}
-  .cover .sub{margin-top:26px;font-size:28px;color:var(--muted);font-weight:400}
-  .cover .chips{position:absolute;left:64px;bottom:80px;display:flex;gap:14px}
-  .chip{padding:12px 24px;border-radius:999px;background:var(--card);border:1px solid var(--border2);font-size:22px;font-weight:600}
-  .chip i{font-style:normal;color:var(--accent);margin-right:8px}
+  .cover{display:grid;grid-template-columns:1fr 520px;gap:40px}
+  .cover h1{margin-top:150px}
+  .cover .sub{margin-top:20px;font-size:20px;color:var(--muted);line-height:1.4;max-width:520px}
+  .cover .ill{background:transparent;border:0;margin-top:30px;height:580px}
 
-  /* contexto */
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;overflow:hidden}
-  .stat{padding:40px 36px;height:330px;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--border)}
-  .stat:last-child{border:0}
-  .stat b{font-size:140px;line-height:1;font-weight:800;color:var(--accent)}
-  .stat p{font-size:28px;font-weight:600;line-height:1.2}
-  .stat small{font-size:20px;color:var(--subtle)}
-
-  /* workstream */
-  .price{position:absolute;right:64px;top:92px;text-align:right}
-  .price b{display:block;font-size:60px;font-weight:800;color:var(--accent);line-height:1}
-  .price small{font-size:18px;color:var(--subtle);text-transform:uppercase;letter-spacing:.08em}
-  .dur{display:inline-block;margin-top:10px;background:var(--ink);color:#fff;padding:6px 16px;border-radius:999px;font-weight:600;font-size:18px}
-  .ws-head{display:flex;align-items:center;gap:24px;margin-top:22px}
-  .num{width:84px;height:84px;border-radius:16px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:48px;font-weight:800;flex:none}
-  .ctx{margin-top:18px;font-size:26px;color:var(--muted);max-width:880px;line-height:1.3}
-  .ctx b{color:var(--ink);font-weight:600}
-  .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
-  .box{padding:26px 30px;height:300px}
-  .box.get{background:var(--ink);color:#fff;border:0}
-  .box h3{font-size:18px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px;color:var(--subtle);font-weight:600}
-  .box.get h3{color:#bbb}
-  .item{display:flex;align-items:center;gap:16px;font-size:26px;font-weight:500;margin-bottom:16px;line-height:1.15}
-  .ico{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;flex:none;font-size:23px;background:var(--bg3)}
-  .get .ico{background:rgba(255,255,255,.12)}
-
-  /* ux visual: 4 beneficios */
-  .ben{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
-  .ben div{padding:14px 16px;border-radius:12px;background:var(--card);border:1px solid var(--border);font-size:20px;font-weight:600;border-left:5px solid var(--accent)}
-  .ben div:nth-child(2){border-left-color:var(--blue)}
-  .ben div:nth-child(3){border-left-color:var(--green)}
-  .ben div:nth-child(4){border-left-color:var(--amber)}
-
-  /* research opciones */
-  .opts{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
-  .opt{padding:28px 32px;height:430px;position:relative;display:flex;flex-direction:column}
+  /* research opts */
+  .opt{padding:16px 20px;margin-bottom:12px;display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center}
   .opt.rec{border:2px solid var(--accent)}
-  .opt .badge{position:absolute;top:-16px;left:28px;background:var(--accent);color:#fff;padding:4px 16px;border-radius:999px;font-weight:600;font-size:18px}
-  .opt h3{font-size:34px;font-weight:700;margin-top:4px}
-  .opt .p{font-size:52px;font-weight:800;margin:10px 0 2px}
-  .opt .p small{font-size:18px;font-weight:500;color:var(--subtle);letter-spacing:.06em}
-  .opt ul{list-style:none;margin-top:14px}
-  .opt li{font-size:24px;font-weight:500;margin-bottom:12px;display:flex;gap:12px;align-items:flex-start;line-height:1.2}
-  .opt li::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--accent);flex:none;margin-top:8px}
-  .opt .tag2{margin-top:auto;font-size:20px;color:var(--muted);border-top:1px solid var(--border2);padding-top:14px}
-  .opt .tag2 b{color:var(--ink)}
+  .opt h3{font-size:20px;font-weight:700}
+  .opt p{font-size:16px;color:var(--muted);grid-column:1}
+  .opt .pr{grid-column:2;grid-row:1/3;font-size:28px;font-weight:800;text-align:right}
+  .opt .pr small{display:block;font-size:16px;font-weight:500;color:var(--subtle)}
+  .opt.rec .pr{color:var(--accent)}
 
-  /* timeline */
-  .gantt{margin-top:26px;padding:24px 32px}
-  .grow{display:grid;grid-template-columns:270px repeat(6,1fr);gap:0 6px;align-items:center;margin-bottom:12px}
-  .gh{font-size:18px;color:var(--subtle);text-align:center;font-weight:600;line-height:1.2}
-  .gl{font-size:22px;font-weight:600}
-  .bar{height:36px;border-radius:8px;background:var(--ink);color:#fff;font-size:16px;font-weight:600;display:flex;align-items:center;padding:0 12px;white-space:nowrap}
-  .bar.r{background:var(--accent)}
-  .bar.s{background:#BDBBB6;color:var(--ink)}
-  .bar.a{background:var(--green)}
-  .gsep{border-top:1px dashed var(--border2);margin:4px 0 14px}
-  .deadline{margin-top:16px;display:flex;align-items:center;gap:14px;font-size:22px;font-weight:600}
-  .deadline i{width:16px;height:16px;border-radius:50%;background:var(--accent);flex:none}
+  /* gantt */
+  .gantt{margin-top:22px;padding:22px 28px}
+  .grow{display:grid;grid-template-columns:210px repeat(6,1fr);gap:0 6px;align-items:center;margin-bottom:10px}
+  .gh{font-size:16px;color:var(--subtle);text-align:center;font-weight:600}
+  .gl{font-size:18px;font-weight:600}
+  .gl small{display:block;font-size:16px;color:var(--subtle);font-weight:400}
+  .bar{height:32px;border-radius:8px;background:var(--ink);color:#fff;font-size:16px;font-weight:500;display:flex;align-items:center;padding:0 12px;white-space:nowrap;grid-row:1}
+  .bar.r{background:var(--accent)} .bar.s{background:#C9C7C2;color:var(--ink)} .bar.a{background:var(--green)}
+  .gsep{border-top:1px dashed var(--border2);margin:4px 0 12px}
+  .legend{display:flex;gap:22px;margin-top:34px;font-size:16px;color:var(--muted)}
+  .legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px;background:var(--c)}
 
-  /* inversion */
-  .inv{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
-  .scn{padding:30px 32px;height:420px;display:flex;flex-direction:column}
+  /* inversión */
+  .inv{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
+  .scn{padding:26px 30px}
   .scn.rec{border:2px solid var(--accent)}
-  .scn h3{font-size:22px;letter-spacing:.1em;text-transform:uppercase;color:var(--subtle);font-weight:600}
-  .scn .big{font-size:76px;font-weight:800;line-height:1;margin:14px 0 4px}
+  .scn h3{font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--subtle);font-weight:600}
+  .scn .big{font-size:44px;font-weight:800;line-height:1.1;margin-top:8px}
   .scn .big.red{color:var(--accent)}
-  .scn small{font-size:20px;color:var(--subtle)}
-  .scn .ln{display:flex;justify-content:space-between;font-size:26px;font-weight:500;padding:12px 0;border-bottom:1px solid var(--border)}
-  .scn .ln b{font-weight:700}
-  .scn .ln:last-of-type{border:0}
-  .scn .rows{margin-top:auto}
+  .scn small.s{font-size:16px;color:var(--subtle)}
+  .stack{display:flex;height:26px;border-radius:8px;overflow:hidden;margin:22px 0 16px}
+  .stack div{height:100%}
+  .ln{display:flex;align-items:center;gap:10px;font-size:18px;padding:8px 0;border-bottom:1px solid var(--border)}
+  .ln:last-child{border:0}
+  .ln i{width:12px;height:12px;border-radius:3px;flex:none}
+  .ln span{flex:1}
+  .ln b{font-weight:700}
+  .when{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:18px}
+  .when div{padding:16px 22px;font-size:18px;line-height:1.4;color:var(--muted)}
+  .when b{display:block;color:var(--ink);font-size:20px;margin-bottom:2px}
+  .when .r b{color:var(--accent)}
+  .mile{position:relative;margin:30px 90px 0 70px;height:64px}
+  .mile::before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:var(--border2);border-radius:2px}
+  .mile div{position:absolute;top:0;transform:translateX(-50%);text-align:center;font-size:16px;color:var(--muted);line-height:1.3;white-space:nowrap}
+  .mile div::before{content:"";display:block;width:20px;height:20px;border-radius:50%;background:var(--ink);margin:0 auto 8px;border:4px solid var(--bg)}
+  .mile div.r::before{background:var(--accent)} .mile div.g::before{background:var(--green)}
+  .mile b{display:block;color:var(--ink);font-weight:600}
+  .note{margin-top:18px;font-size:16px;color:var(--muted);display:flex;gap:10px;align-items:center}
 
   .nav{position:fixed;bottom:8px;right:12px;color:#777;font:13px system-ui;z-index:9}
   @media print{
@@ -132,125 +128,225 @@
 const IVA = 0.16;
 const LOGO = "assets/userfirst-logo.png";
 const COPY = 95000, UX = 240000;
-const RES_A = 210000;   // research cara a cara completo (reclutamiento acelerado)
+const RES_A = 210000;   // research cara a cara (reclutamiento acelerado)
 const RES_B = 110000;   // alternativa: encuestas de guerrilla
 const mxn = v => "$" + v.toLocaleString("es-MX");
 const totA = COPY+UX+RES_A, totB = COPY+UX+RES_B;
 
-const hdr = (lab) => `<div class="top"><img src="${LOGO}" alt="User First"><span class="lab">${lab}</span></div>`;
+/* ====== ILUSTRACIONES (SVG propios, paleta User First) ====== */
+const C = {ink:"#111",red:"#E02020",gray:"#C9C7C2",lg:"#EDECEA",mut:"#555",sub:"#888",grn:"#1A9148",blu:"#1B6FD8",amb:"#C97000"};
+const frame = (x,y,w,h,chip,hot) => `
+  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#fff" stroke="${hot?C.red:'#D8D6D1'}" stroke-width="${hot?2:1.5}"/>
+  <path d="M${x} ${y+12}a12 12 0 0 1 12-12h${w-24}a12 12 0 0 1 12 12v18h-${w}z" fill="${C.lg}"/>
+  <circle cx="${x+18}" cy="${y+15}" r="4" fill="#C9C7C2"/><circle cx="${x+32}" cy="${y+15}" r="4" fill="#C9C7C2"/><circle cx="${x+46}" cy="${y+15}" r="4" fill="#C9C7C2"/>
+  ${chip?`<rect x="${x+w-110}" y="${y+6}" width="98" height="18" rx="9" fill="${hot?C.red:'#C9C7C2'}"/><text x="${x+w-61}" y="${y+19}" text-anchor="middle" font-size="12" font-weight="700" fill="${hot?'#fff':C.ink}" letter-spacing=".8">${chip}</text>`:""}`;
+const lock = (x,y,open,col) => `<g transform="translate(${x},${y})"><rect x="0" y="9" width="20" height="14" rx="3" fill="${col}"/><path d="M4 9V6a6 6 0 0 1 ${open?'11-2':'12 0'}" fill="none" stroke="${col}" stroke-width="2.4" stroke-linecap="round"/></g>`;
+const person = (x,y,col=C.ink) => `<circle cx="${x}" cy="${y}" r="6" fill="${col}"/><path d="M${x-9} ${y+22}a9 11 0 0 1 18 0z" fill="${col}"/>`;
+const arrowDot = (cx,cy) => `<circle cx="${cx}" cy="${cy}" r="15" fill="${C.red}"/><path d="M${cx} ${cy-7}v14m-6-6l6 6 6-6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+
+const ILL = {};
+
+ILL.cover = `<svg viewBox="0 0 520 580">
+  ${frame(10,70,500,360,"visa.com.mx",true)}
+  <rect x="26" y="116" width="468" height="24" rx="6" fill="${C.lg}"/>
+  ${["Personas","Negocios","Beneficios","Viajes"].map((t,i)=>`<text x="${40+i*100}" y="133" font-size="14" font-weight="600" fill="${i==2?C.red:C.mut}">${t}</text>`).join("")}
+  <rect x="26" y="152" width="468" height="140" rx="10" fill="${C.ink}"/>
+  <text x="46" y="212" font-size="30" font-weight="800" fill="#fff">Tu Visa te lleva</text>
+  <text x="46" y="248" font-size="30" font-weight="800" fill="${C.red}">más lejos</text>
+  <rect x="330" y="176" width="140" height="92" rx="8" fill="#2a2a2a"/><circle cx="372" cy="212" r="14" fill="${C.red}"/><path d="M330 268l50-36 40 24 50-34v46z" fill="#444"/>
+  ${[0,1,2].map(i=>`<rect x="${26+i*160}" y="308" width="148" height="100" rx="8" fill="#fff" stroke="#E2E0DB"/><rect x="${26+i*160}" y="308" width="5" height="100" rx="2" fill="${[C.red,C.blu,C.grn][i]}"/><rect x="${44+i*160}" y="328" width="90" height="9" rx="4" fill="#D8D6D1"/><rect x="${44+i*160}" y="346" width="70" height="9" rx="4" fill="#E8E6E1"/><rect x="${44+i*160}" y="376" width="52" height="16" rx="8" fill="${C.lg}"/>`).join("")}
+  <g><rect x="0" y="20" width="150" height="40" rx="20" fill="#fff" stroke="#D8D6D1"/><circle cx="24" cy="40" r="10" fill="${C.red}"/><text x="44" y="46" font-size="17" font-weight="700">Copy</text></g>
+  <g><rect x="360" y="440" width="150" height="40" rx="20" fill="#fff" stroke="#D8D6D1"/><circle cx="384" cy="460" r="10" fill="${C.blu}"/><text x="404" y="466" font-size="17" font-weight="700">UX</text></g>
+  <g><rect x="150" y="500" width="190" height="40" rx="20" fill="#fff" stroke="#D8D6D1"/><circle cx="174" cy="520" r="10" fill="${C.grn}"/><text x="194" y="526" font-size="17" font-weight="700">Research</text></g>
+</svg>`;
+
+ILL.context = `<svg viewBox="0 0 520 500">
+  ${frame(10,10,500,480,"visa.com.mx")}
+  <rect x="26" y="56" width="468" height="26" rx="6" fill="${C.lg}"/>
+  ${["Personas","Negocios","Innovadores","Todos","Visa Club"].map((t,i)=>`<text x="${38+i*92}" y="74" font-size="14" font-weight="600" fill="${C.mut}">${t}</text>`).join("")}
+  <rect x="392" y="60" width="96" height="18" rx="9" fill="${C.ink}"/><text x="440" y="73" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Regístrate</text>
+  <rect x="26" y="98" width="468" height="170" rx="10" fill="#D8D6D1"/>
+  <text x="46" y="160" font-size="26" font-weight="700" fill="#888">Enjoy extraordinary</text>
+  <text x="46" y="192" font-size="26" font-weight="700" fill="#888">experiences</text>
+  <rect x="46" y="212" width="130" height="30" rx="15" fill="#A9A7A2"/>
+  ${[["Visa Club",C.red],["Viajes",C.blu],["Sala VIP",C.grn],["Cinemex",C.amb]].map((c,i)=>`<rect x="${26+i*118}" y="288" width="108" height="92" rx="8" fill="#fff" stroke="#E2E0DB"/><rect x="${26+i*118}" y="288" width="108" height="6" rx="3" fill="${c[1]}"/><text x="${36+i*118}" y="330" font-size="14" font-weight="600">${c[0]}</text><rect x="${36+i*118}" y="344" width="70" height="8" rx="4" fill="#E8E6E1"/>`).join("")}
+  <rect x="26" y="398" width="468" height="76" rx="8" fill="${C.lg}"/>
+  ${[0,1,2,3,4,5].map(i=>`<rect x="${42+i*74}" y="${416+(i%2)*14}" width="60" height="26" rx="4" fill="#fff" stroke="#D8D6D1" transform="rotate(${[-4,3,-2,5,-3,2][i]} ${72+i*74} 440)"/>`).join("")}
+  ${[[360,160,1],[300,40,2],[470,330,3],[460,88,4],[250,430,5]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="14" fill="${C.red}" stroke="#fff" stroke-width="3"/><text x="${p[0]}" y="${p[1]+5}" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">${p[2]}</text>`).join("")}
+</svg>`;
+
+ILL.copy = `<svg viewBox="0 0 520 500">
+  ${frame(10,10,500,200,"HOY")}
+  <text x="34" y="96" font-size="26" font-weight="700" fill="#999">Disfruta de experiencias</text>
+  <text x="34" y="128" font-size="26" font-weight="700" fill="#999">extraordinarias</text>
+  <rect x="34" y="146" width="300" height="8" rx="4" fill="#E2E0DB"/><rect x="34" y="162" width="220" height="8" rx="4" fill="#E2E0DB"/>
+  <rect x="34" y="178" width="150" height="22" rx="11" fill="${C.lg}"/><text x="109" y="194" text-anchor="middle" font-size="13" font-weight="600" fill="${C.sub}">Traducción global</text>
+  ${arrowDot(260,236)}
+  ${frame(10,264,500,226,"PROPUESTA",true)}
+  <text x="34" y="344" font-size="30" font-weight="800">Tu Visa te lleva</text>
+  <text x="34" y="378" font-size="30" font-weight="800" fill="${C.red}">más lejos</text>
+  <text x="34" y="410" font-size="17" fill="${C.mut}">Cashback en tu próximo viaje</text>
+  ${["Jóvenes","Familias","Viajeros"].map((t,i)=>`<rect x="${34+i*112}" y="430" width="100" height="32" rx="16" fill="#fff" stroke="${C.red}" stroke-width="1.5"/><text x="${84+i*112}" y="451" text-anchor="middle" font-size="15" font-weight="600" fill="${C.red}">${t}</text>`).join("")}
+  <g transform="translate(380,350)"><rect width="110" height="64" rx="10" fill="${C.ink}"/><text x="55" y="27" text-anchor="middle" font-size="13" font-weight="600" fill="#bbb">TONO</text><text x="55" y="50" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">México</text></g>
+</svg>`;
+
+ILL.ux = `<svg viewBox="0 0 520 500">
+  <rect x="10" y="10" width="240" height="290" rx="12" fill="#fff" stroke="#D8D6D1" stroke-width="1.5"/>
+  <text x="26" y="38" font-size="13" font-weight="700" fill="${C.sub}" letter-spacing="1">HOY</text>
+  <g stroke="${C.red}" stroke-width="1.5" stroke-dasharray="4 4" fill="none" opacity=".6"><path d="M80 80L180 120L90 170L190 210L100 250L170 90"/><path d="M60 130L200 70M70 220L200 160"/></g>
+  ${[["Ofertas",50,64,-5],["Cashback",140,100,4],["Producto",34,150,3],["Extranjero",130,188,-4],["Visa Club",60,242,5]].map(t=>`<g transform="rotate(${t[3]} ${t[1]+45} ${t[2]+20})"><rect x="${t[1]}" y="${t[2]}" width="96" height="40" rx="8" fill="${C.lg}" stroke="#C9C7C2"/><text x="${t[1]+48}" y="${t[2]+25}" text-anchor="middle" font-size="14" font-weight="600" fill="${C.mut}">${t[0]}</text></g>`).join("")}
+  <rect x="270" y="10" width="240" height="290" rx="12" fill="#fff" stroke="${C.red}" stroke-width="2"/>
+  <text x="286" y="38" font-size="13" font-weight="700" fill="${C.red}" letter-spacing="1">PROPUESTA</text>
+  <rect x="286" y="50" width="208" height="22" rx="6" fill="${C.lg}"/><text x="298" y="66" font-size="13" font-weight="600" fill="${C.mut}">Beneficios</text>
+  ${[["En México",C.red],["Cashback",C.blu],["Incluidos",C.grn],["En el mundo",C.amb]].map((t,i)=>{const x=286+(i%2)*106,y=86+Math.floor(i/2)*100;return `<rect x="${x}" y="${y}" width="102" height="90" rx="8" fill="#fff" stroke="#E2E0DB"/><rect x="${x}" y="${y}" width="102" height="6" rx="3" fill="${t[1]}"/><circle cx="${x+22}" cy="${y+36}" r="11" fill="${t[1]}" opacity=".18"/><text x="${x+10}" y="${y+72}" font-size="14" font-weight="600">${t[0]}</text>`}).join("")}
+  ${arrowDot(260,155).replace('M260 148v14m-6-6l6 6 6-6','M252 155h16m-6-6l6 6-6 6')}
+  <rect x="10" y="322" width="500" height="168" rx="12" fill="#fff" stroke="#D8D6D1" stroke-width="1.5"/>
+  <text x="26" y="352" font-size="13" font-weight="700" fill="${C.sub}" letter-spacing="1">REGISTRO SOLO CUANDO IMPORTA</text>
+  <rect x="26" y="376" width="200" height="86" rx="12" fill="#E8F4EC" stroke="${C.grn}"/>
+  ${lock(40,394,true,C.grn)}<text x="72" y="410" font-size="15" font-weight="700" fill="${C.grn}">Libre</text><text x="40" y="446" font-size="15" fill="${C.mut}">Ver contenido de marca</text>
+  <path d="M236 419h38m-8-8l8 8-8 8" stroke="${C.red}" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="284" y="376" width="200" height="86" rx="12" fill="${C.ink}"/>
+  ${lock(298,394,false,"#fff")}<text x="330" y="410" font-size="15" font-weight="700" fill="#fff">Login / OTP</text><text x="298" y="446" font-size="15" fill="#ccc">Activar un beneficio</text>
+</svg>`;
+
+ILL.research = `<svg viewBox="0 0 520 500">
+  <g stroke="#C9C7C2" stroke-width="2" stroke-dasharray="3 6" fill="none"><path d="M350 90L170 190L290 300L350 90"/></g>
+  ${[["Monterrey",350,90],["Guadalajara",170,190],["CDMX",290,300]].map(c=>`
+    <circle cx="${c[1]}" cy="${c[2]}" r="52" fill="#fff" stroke="#E2E0DB"/>
+    <circle cx="${c[1]}" cy="${c[2]}" r="30" fill="${C.red}"/>
+    <path d="M${c[1]} ${c[2]+14}c-9-10-12-15-12-20a12 12 0 0 1 24 0c0 5-3 10-12 20z" fill="#fff"/><circle cx="${c[1]}" cy="${c[2]-6}" r="4.5" fill="${C.red}"/>
+    <text x="${c[1]}" y="${c[2]+78}" text-anchor="middle" font-size="17" font-weight="700">${c[0]}</text>`).join("")}
+  ${person(410,40,C.ink)}${person(448,70,"#888")}${person(430,118,C.red)}
+  ${person(100,140,"#888")}${person(110,230,C.ink)}${person(60,185,C.red)}
+  ${person(360,280,C.red)}${person(236,360,"#888")}${person(340,350,C.ink)}
+  <g transform="translate(10,400)">
+    ${[["Encuesta","Qué entienden",C.ink],["Entrevista","Por qué",C.ink],["Hallazgos","Qué cambiar",C.red]].map((s,i)=>`<rect x="${i*168}" y="0" width="156" height="78" rx="12" fill="${s[2]==C.red?C.red:'#fff'}" stroke="${s[2]==C.red?C.red:'#D8D6D1'}"/><text x="${i*168+16}" y="32" font-size="18" font-weight="700" fill="${s[2]==C.red?'#fff':C.ink}">${s[0]}</text><text x="${i*168+16}" y="56" font-size="15" fill="${s[2]==C.red?'#ffd6d6':C.mut}">${s[1]}</text>${i<2?`<path d="M${i*168+158} 39h8m-4-4l4 4-4 4" stroke="${C.sub}" stroke-width="2" fill="none"/>`:""}`).join("")}
+  </g>
+</svg>`;
+
+/* ====== COMPONENTES ====== */
+const hdr = lab => `<div class="top"><img src="${LOGO}" alt="User First"><span class="lab">${lab}</span></div>`;
 const foot = (l,n) => `<div class="foot"><span>${l}</span><span>${n}</span></div>`;
-const items = a => a.map(d=>`<div class="item"><span class="ico">${d[0]}</span>${d[1]}</div>`).join("");
+const lis = a => a.map(t=>`<div class="li"><i></i>${t}</div>`).join("");
+const pills = a => `<div class="pills">${a.map(t=>`<span class="pill">${t}</span>`).join("")}</div>`;
+
+const wsSlide = (o) => `<section class="slide">
+  ${hdr(`Workstream ${o.n} de 3`)}
+  <div class="split">
+    <div>
+      <div class="hd"><div class="num">${o.n}</div><h2>${o.title}</h2></div>
+      <p class="ctx">${o.ctx}</p>
+      <div class="meta">
+        <div class="card tile"><small>Inversión</small><b class="red">${mxn(o.price)}</b></div>
+        <div class="card tile"><small>Duración</small><b>${o.dur}</b></div>
+      </div>
+      <div class="sec">Qué haremos</div>${lis(o.haremos)}
+      <div class="sec">Qué entregamos</div>${pills(o.entregas)}
+    </div>
+    <div class="card ill">${o.svg}</div>
+  </div>
+  ${foot("User First · Visa México",o.page)}
+</section>`;
 
 const slides = [];
 
 /* 1 portada */
-slides.push(`<section class="slide cover">
+slides.push(`<section class="slide">
   ${hdr("Propuesta · Diciembre 2026")}
-  <h1>Un visa.com.mx que <span class="red">suena y funciona</span> como México</h1>
-  <p class="sub">Copy · UX · Validación con usuarios — listo antes del 31 de enero</p>
-  <div class="chips"><div class="chip"><i>1</i>Copy y contenido</div><div class="chip"><i>2</i>UX y flujos</div><div class="chip"><i>3</i>Validación con usuarios</div></div>
+  <div class="cover">
+    <div><h1>Un visa.com.mx que <span class="red">suena y funciona</span> como México</h1>
+    <p class="sub">Copy, UX y validación con usuarios, listos antes del 31 de enero.</p></div>
+    <div class="ill">${ILL.cover}</div>
+  </div>
   ${foot("Visa México","1")}
 </section>`);
 
 /* 2 contexto */
 slides.push(`<section class="slide">
   ${hdr("Contexto")}
-  <h2 style="margin-top:26px">Un sitio global tratando de hablarle a México</h2>
-  <div class="stats card">
-    <div class="stat"><b>1</b><p>sitio global con contenido traducido</p><small>Vocabulario de otros mercados</small></div>
-    <div class="stat"><b>4</b><p>tipos de beneficio sin organizar</p><small>Local · cashback · producto · extranjero</small></div>
-    <div class="stat"><b>2</b><p>audiencias en el mismo espacio</p><small>Consumidor y negocios / emisores</small></div>
+  <div class="split">
+    <div>
+      <h2>Un sitio global tratando de hablarle a México</h2>
+      <div class="sec">Lo que vemos hoy</div>
+      ${[["Contenido traducido, no tropicalizado"],["Consumidor y negocios en el mismo espacio"],["4 tipos de beneficio mezclados"],["Registro obligatorio para ver marca"],["Landing pages sin inventario"]].map((t,i)=>`<div class="li"><span style="width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:16px;font-weight:700;flex:none">${i+1}</span>${t[0]}</div>`).join("")}
+      <div class="meta" style="margin-top:26px"><div class="card tile"><small>Alcance</small><b>Sin tocar infraestructura</b></div></div>
+    </div>
+    <div class="card ill">${ILL.context}</div>
   </div>
-  ${foot("Sin tocar infraestructura ni estructura base","2")}
+  ${foot("Hallazgos de la sesión con Visa · 14 dic","2")}
 </section>`);
 
 /* 3 copy */
-slides.push(`<section class="slide">
-  ${hdr("Workstream 1 de 3")}
-  <div class="price"><b>${mxn(COPY)}</b><small>MXN + IVA</small><br><span class="dur">3 semanas</span></div>
-  <div class="ws-head"><div class="num">1</div><h2>Copy y contenido</h2></div>
-  <p class="ctx">El sitio es <b>global y traducido</b>: vocabulario que no suena mexicano y mensajes que no distinguen a quién le hablan.</p>
-  <div class="cols">
-    <div class="box card"><h3>Qué haremos</h3>${items([["✍️","Auditar y reescribir el wording"],["🎯","Copy por segmento mexicano"],["🎙️","Definir tono y voz"]])}</div>
-    <div class="box card get"><h3>Qué entregamos</h3>${items([["📄","Copy final listo para tecnología"],["📘","Guía de tono y voz"],["👥","Pool de UX writers on demand"]])}</div>
-  </div>
-  ${foot("User First · Visa México","3")}
-</section>`);
+slides.push(wsSlide({n:1,title:"Copy y contenido",price:COPY,dur:"3 semanas",page:"3",svg:ILL.copy,
+  ctx:"Del contenido <b>global y traducido</b> a copy pensado para segmentos mexicanos.",
+  haremos:["Auditar y reescribir el wording","Escribir por segmento","Definir tono y voz de Visa México"],
+  entregas:["Copy final para tecnología","Guía de tono","Pool de UX writers"]}));
 
 /* 4 ux */
-slides.push(`<section class="slide">
-  ${hdr("Workstream 2 de 3")}
-  <div class="price"><b>${mxn(UX)}</b><small>MXN + IVA</small><br><span class="dur">4 semanas</span></div>
-  <div class="ws-head"><div class="num">2</div><h2>UX y flujos del sitio</h2></div>
-  <p class="ctx"><b>4 tipos de beneficio mezclados</b>, secciones confusas y registro obligatorio hasta para leer. Incluye imágenes y jerarquía visual.</p>
-  <div class="ben"><div>Ofertas locales</div><div>Cashback en el extranjero</div><div>Beneficios de producto</div><div>Ofertas en otros países</div></div>
-  <div class="cols" style="margin-top:20px">
-    <div class="box card" style="height:262px"><h3>Qué haremos</h3>${items([["🧱","Reordenar la arquitectura"],["🔐","Separar registro y navegación"],["🖼️","Imágenes y jerarquía visual"]])}</div>
-    <div class="box card get" style="height:262px"><h3>Qué entregamos</h3>${items([["⚡","MVP negociable con tecnología"],["🌟","Visión ideal a largo plazo"],["📐","Wireframes y flujos priorizados"]])}</div>
-  </div>
-  ${foot("User First · Visa México","4")}
-</section>`);
+slides.push(wsSlide({n:2,title:"UX y flujos del sitio",price:UX,dur:"4 semanas",page:"4",svg:ILL.ux,
+  ctx:"Ordenar <b>4 tipos de beneficio</b> y quitar fricción, con cambios viables para tecnología. Incluye imágenes.",
+  haremos:["Reordenar la arquitectura de información","Separar registro y navegación","Definir imágenes y jerarquía visual"],
+  entregas:["MVP negociable","Visión ideal","Wireframes y flujos"]}));
 
 /* 5 research */
 slides.push(`<section class="slide">
   ${hdr("Workstream 3 de 3")}
-  <div class="ws-head" style="margin-top:14px"><div class="num">3</div><h2>Validación con usuarios: dos rutas</h2></div>
-  <div class="opts">
-    <div class="opt card rec"><span class="badge">Mayor profundidad</span>
-      <h3>A · Research cara a cara</h3>
-      <div class="p">${mxn(RES_A)}<small> MXN + IVA</small></div>
-      <ul><li>Encuestas + entrevistas presenciales</li><li>CDMX · Monterrey · Guadalajara</li><li>Generaciones y tipos de tarjeta</li></ul>
-      <div class="tag2"><b>Condición:</b> reclutamiento acelerado, confirmado en diciembre</div>
+  <div class="split">
+    <div>
+      <div class="hd"><div class="num">3</div><h2>Validación con usuarios</h2></div>
+      <p class="ctx">Comprobar que <b>conceptos, secciones y propuesta de valor</b> se entienden. Dos rutas según el tiempo de reclutamiento.</p>
+      <div class="sec">Elige la ruta</div>
+      <div class="card opt rec"><h3>A · Cara a cara</h3><p>Encuestas + entrevistas presenciales. Reclutamiento acelerado.</p><div class="pr">${mxn(RES_A)}<small>MXN + IVA</small></div></div>
+      <div class="card opt"><h3>B · Guerrilla</h3><p>Intercepts cortos, 150–200 respuestas. Sin reclutar.</p><div class="pr">${mxn(RES_B)}<small>MXN + IVA</small></div></div>
+      <div class="sec">Qué entregamos</div>${pills(["Hallazgos por sección","Recomendaciones priorizadas"])}
     </div>
-    <div class="opt card"><span class="badge" style="background:var(--ink)">Más ágil</span>
-      <h3>B · Encuestas de guerrilla</h3>
-      <div class="p">${mxn(RES_B)}<small> MXN + IVA</small></div>
-      <ul><li>Intercepts cortos en puntos de alto tráfico</li><li>Mismas 3 ciudades, 150–200 respuestas</li><li>Sin depender de reclutamiento</li></ul>
-      <div class="tag2"><b>Resultado:</b> validación rápida de conceptos, con menos profundidad</div>
-    </div>
+    <div class="card ill">${ILL.research}</div>
   </div>
-  ${foot("Ambas validan conceptos, secciones y propuesta de valor","5")}
+  ${foot("CDMX · Monterrey · Guadalajara · distintas generaciones y tipos de tarjeta","5")}
 </section>`);
 
-/* 6 timeline (6 semanas: 21-dic → 31-ene) */
+/* 6 timeline */
 const wk = ["21 dic","28 dic","4 ene","11 ene","18 ene","25 ene"];
-const row = (label, cells) => `<div class="gl">${label}</div>` + cells;
-const bar = (s,l,txt,cls="") => `<div class="bar ${cls}" style="grid-row:1;grid-column:${s+2}/span ${l}">${txt}</div>`;
-const ganttRow = (label, bars) => {
-  // bars: array of [start,len,text,cls]; fill with empty cells via grid-column placement
-  return `<div class="grow"><div class="gl" style="grid-column:1;grid-row:1">${label}</div>` + bars.map(b=>bar(...b)).join("") + `</div>`;
-};
+const bar = (s,l,txt,cls="") => `<div class="bar ${cls}" style="grid-column:${s+2}/span ${l}">${txt}</div>`;
+const gr = (label,sub,bars) => `<div class="grow"><div class="gl" style="grid-column:1;grid-row:1">${label}${sub?`<small>${sub}</small>`:""}</div>${bars.map(b=>bar(...b)).join("")}</div>`;
 slides.push(`<section class="slide">
   ${hdr("Tiempos")}
-  <h2 style="margin-top:16px">Cómo llegamos al 31 de enero</h2>
+  <h2 style="margin-top:20px">Cómo llegamos al 31 de enero</h2>
   <div class="gantt card">
     <div class="grow"><div></div>${wk.map(w=>`<div class="gh">${w}</div>`).join("")}</div>
-    ${ganttRow("1 · Copy",[[0,3,"Borrador"],[4,1,"Ajuste final","s"]])}
-    ${ganttRow("2 · UX y flujos",[[0,4,"MVP + visión ideal"],[4,1,"Ajustes","s"]])}
+    ${gr("1 · Copy","",[[0,3,"Borrador"],[4,1,"Ajuste","s"]])}
+    ${gr("2 · UX y flujos","",[[0,4,"MVP + visión ideal"],[4,1,"Ajuste","s"]])}
     <div class="gsep"></div>
-    ${ganttRow("3A · Cara a cara",[[0,2,"Reclutar","s"],[2,2,"Campo","r"],[4,1,"Síntesis","r"]])}
-    ${ganttRow("3B · Guerrilla",[[0,1,"Diseño","s"],[2,1,"Campo","r"],[3,1,"Síntesis","r"]])}
+    ${gr("3A · Cara a cara","cierra 23 ene",[[0,2,"Reclutar","s"],[2,2,"Campo","r"],[4,1,"Síntesis","r"]])}
+    ${gr("3B · Guerrilla","cierra 16 ene",[[0,1,"Diseño","s"],[2,1,"Campo","r"],[3,1,"Síntesis","r"]])}
     <div class="gsep"></div>
-    ${ganttRow("Solicitudes a tecnología",[[4,2,"Entrega a Visa","a"]])}
+    ${gr("Solicitudes a tecnología","",[[4,2,"Entrega a Visa","a"]])}
   </div>
-  <div class="deadline"><i></i>Ruta A cierra hallazgos el 23 ene · Ruta B el 16 ene, con 2 semanas de colchón</div>
-  ${foot("Arranque propuesto 21 dic · semanas del 24 dic al 1 ene con ritmo reducido","6")}
+  <div class="mile">
+    <div style="left:0%"><b>18 dic</b>Presentación</div>
+    <div style="left:22%"><b>21 dic</b>Arranque</div>
+    <div class="r" style="left:55%"><b>4–16 ene</b>Campo de research</div>
+    <div class="r" style="left:77%"><b>23 ene</b>Hallazgos (ruta A)</div>
+    <div class="g" style="left:100%"><b>31 ene</b>Solicitudes a tecnología</div>
+  </div>
+  <div class="legend"><span style="--c:#111">Diseño y producción</span><span style="--c:#E02020">Research</span><span style="--c:#C9C7C2">Preparación / ajuste</span><span style="--c:#1A9148">Entrega a Visa</span></div>
+  ${foot("Arranque propuesto 21 dic · 24 dic–1 ene con ritmo reducido","6")}
 </section>`);
 
-/* 7 inversion */
+/* 7 inversión */
+const scn = (cls,title,tot,res,resName) => {
+  const parts=[[COPY,"#C9C7C2","Copy y contenido"],[UX,C.ink,"UX y flujos"],[res,C.red,resName]];
+  return `<div class="card scn ${cls}"><h3>${title}</h3>
+    <div class="big ${cls?'red':''}">${mxn(tot)}</div><small class="s">MXN + IVA · ${mxn(Math.round(tot*(1+IVA)))} con IVA</small>
+    <div class="stack">${parts.map(p=>`<div style="width:${p[0]/tot*100}%;background:${p[1]}"></div>`).join("")}</div>
+    ${parts.map(p=>`<div class="ln"><i style="background:${p[1]}"></i><span>${p[2]}</span><b>${mxn(p[0])}</b></div>`).join("")}
+  </div>`;
+};
 slides.push(`<section class="slide">
   ${hdr("Inversión")}
-  <h2 style="margin-top:16px">Dos escenarios, una misma base</h2>
-  <div class="inv">
-    <div class="scn card rec"><h3>Escenario A · Cara a cara</h3>
-      <div class="big red">${mxn(totA)}</div><small>MXN + IVA · ${mxn(Math.round(totA*(1+IVA)))} con IVA</small>
-      <div class="rows"><div class="ln"><span>Copy y contenido</span><b>${mxn(COPY)}</b></div><div class="ln"><span>UX y flujos</span><b>${mxn(UX)}</b></div><div class="ln"><span>Research cara a cara</span><b>${mxn(RES_A)}</b></div></div>
-    </div>
-    <div class="scn card"><h3>Escenario B · Guerrilla</h3>
-      <div class="big">${mxn(totB)}</div><small>MXN + IVA · ${mxn(Math.round(totB*(1+IVA)))} con IVA</small>
-      <div class="rows"><div class="ln"><span>Copy y contenido</span><b>${mxn(COPY)}</b></div><div class="ln"><span>UX y flujos</span><b>${mxn(UX)}</b></div><div class="ln"><span>Encuestas de guerrilla</span><b>${mxn(RES_B)}</b></div></div>
-    </div>
-  </div>
+  <h2 style="margin-top:20px">Dos escenarios, una misma base</h2>
+  <div class="inv">${scn("rec","Escenario A · Cara a cara",totA,RES_A,"Research cara a cara")}${scn("","Escenario B · Guerrilla",totB,RES_B,"Encuestas de guerrilla")}</div>
+  <div class="when"><div class="card r"><b>Elige A si…</b>Visa confirma reclutamiento en diciembre y quiere entrevistas con profundidad.</div><div class="card"><b>Elige B si…</b>Visa prefiere cerrar hallazgos el 16 ene, con colchón y sin depender de reclutar.</div></div>
   ${foot("Vigencia 30 días · Facturación vía agencia asignada por Visa","7")}
 </section>`);
 
