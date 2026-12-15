@@ -151,8 +151,8 @@ ILL.cover = `<svg viewBox="0 0 520 580">
   <rect x="26" y="116" width="468" height="24" rx="6" fill="${C.lg}"/>
   ${["Personas","Negocios","Beneficios","Viajes"].map((t,i)=>`<text x="${40+i*100}" y="133" font-size="14" font-weight="600" fill="${i==2?C.red:C.mut}">${t}</text>`).join("")}
   <rect x="26" y="152" width="468" height="140" rx="10" fill="${C.ink}"/>
-  <text x="46" y="212" font-size="30" font-weight="800" fill="#fff">Tu Visa te lleva</text>
-  <text x="46" y="248" font-size="30" font-weight="800" fill="${C.red}">más lejos</text>
+  <text x="46" y="212" font-size="28" font-weight="800" fill="#fff">Cashback en tu</text>
+  <text x="46" y="248" font-size="28" font-weight="800" fill="${C.red}">próximo viaje</text>
   <rect x="330" y="176" width="140" height="92" rx="8" fill="#2a2a2a"/><circle cx="372" cy="212" r="14" fill="${C.red}"/><path d="M330 268l50-36 40 24 50-34v46z" fill="#444"/>
   ${[0,1,2].map(i=>`<rect x="${26+i*160}" y="308" width="148" height="100" rx="8" fill="#fff" stroke="#E2E0DB"/><rect x="${26+i*160}" y="308" width="5" height="100" rx="2" fill="${[C.red,C.blu,C.grn][i]}"/><rect x="${44+i*160}" y="328" width="90" height="9" rx="4" fill="#D8D6D1"/><rect x="${44+i*160}" y="346" width="70" height="9" rx="4" fill="#E8E6E1"/><rect x="${44+i*160}" y="376" width="52" height="16" rx="8" fill="${C.lg}"/>`).join("")}
   <g><rect x="0" y="20" width="150" height="40" rx="20" fill="#fff" stroke="#D8D6D1"/><circle cx="24" cy="40" r="10" fill="${C.red}"/><text x="44" y="46" font-size="17" font-weight="700">Copy</text></g>
@@ -183,9 +183,9 @@ ILL.copy = `<svg viewBox="0 0 520 500">
   <rect x="34" y="178" width="150" height="22" rx="11" fill="${C.lg}"/><text x="109" y="194" text-anchor="middle" font-size="13" font-weight="600" fill="${C.sub}">Traducción global</text>
   ${arrowDot(260,236)}
   ${frame(10,264,500,226,"PROPUESTA",true)}
-  <text x="34" y="344" font-size="30" font-weight="800">Tu Visa te lleva</text>
-  <text x="34" y="378" font-size="30" font-weight="800" fill="${C.red}">más lejos</text>
-  <text x="34" y="410" font-size="17" fill="${C.mut}">Cashback en tu próximo viaje</text>
+  <text x="34" y="344" font-size="30" font-weight="800">Cashback en tu</text>
+  <text x="34" y="378" font-size="30" font-weight="800" fill="${C.red}">próximo viaje</text>
+  <text x="34" y="410" font-size="17" fill="${C.mut}">Pagando con tu Visa en Estados Unidos</text>
   ${["Jóvenes","Familias","Viajeros"].map((t,i)=>`<rect x="${34+i*112}" y="430" width="100" height="32" rx="16" fill="#fff" stroke="${C.red}" stroke-width="1.5"/><text x="${84+i*112}" y="451" text-anchor="middle" font-size="15" font-weight="600" fill="${C.red}">${t}</text>`).join("")}
   <g transform="translate(380,350)"><rect width="110" height="64" rx="10" fill="${C.ink}"/><text x="55" y="27" text-anchor="middle" font-size="13" font-weight="600" fill="#bbb">TONO</text><text x="55" y="50" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">México</text></g>
 </svg>`;
@@ -201,7 +201,7 @@ ILL.ux = `<svg viewBox="0 0 520 500">
   ${[["En México",C.red],["Cashback",C.blu],["Incluidos",C.grn],["En el mundo",C.amb]].map((t,i)=>{const x=286+(i%2)*106,y=86+Math.floor(i/2)*100;return `<rect x="${x}" y="${y}" width="102" height="90" rx="8" fill="#fff" stroke="#E2E0DB"/><rect x="${x}" y="${y}" width="102" height="6" rx="3" fill="${t[1]}"/><circle cx="${x+22}" cy="${y+36}" r="11" fill="${t[1]}" opacity=".18"/><text x="${x+10}" y="${y+72}" font-size="14" font-weight="600">${t[0]}</text>`}).join("")}
   ${arrowDot(260,155).replace('M260 148v14m-6-6l6 6 6-6','M252 155h16m-6-6l6 6-6 6')}
   <rect x="10" y="322" width="500" height="168" rx="12" fill="#fff" stroke="#D8D6D1" stroke-width="1.5"/>
-  <text x="26" y="352" font-size="13" font-weight="700" fill="${C.sub}" letter-spacing="1">REGISTRO SOLO CUANDO IMPORTA</text>
+  <text x="26" y="352" font-size="13" font-weight="700" fill="${C.sub}" letter-spacing="1">REGISTRO SOLO PARA ACTIVAR BENEFICIOS</text>
   <rect x="26" y="376" width="200" height="86" rx="12" fill="#E8F4EC" stroke="${C.grn}"/>
   ${lock(40,394,true,C.grn)}<text x="72" y="410" font-size="15" font-weight="700" fill="${C.grn}">Libre</text><text x="40" y="446" font-size="15" fill="${C.mut}">Ver contenido de marca</text>
   <path d="M236 419h38m-8-8l8 8-8 8" stroke="${C.red}" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -254,7 +254,7 @@ const slides = [];
 slides.push(`<section class="slide">
   ${hdr("Propuesta · Diciembre 2026")}
   <div class="cover">
-    <div><h1>Un visa.com.mx que <span class="red">suena y funciona</span> como México</h1>
+    <div><h1>Mejoras a <span class="red">visa.com.mx</span> para el usuario mexicano</h1>
     <p class="sub">Copy, UX y validación con usuarios, listos antes del 31 de enero.</p></div>
     <div class="ill">${ILL.cover}</div>
   </div>
@@ -266,7 +266,7 @@ slides.push(`<section class="slide">
   ${hdr("Contexto")}
   <div class="split">
     <div>
-      <h2>Un sitio global tratando de hablarle a México</h2>
+      <h2>El sitio hoy es global y está traducido</h2>
       <div class="sec">Lo que vemos hoy</div>
       ${[["Contenido traducido, no tropicalizado"],["Consumidor y negocios en el mismo espacio"],["4 tipos de beneficio mezclados"],["Registro obligatorio para ver marca"],["Landing pages sin inventario"]].map((t,i)=>`<div class="li"><span style="width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:16px;font-weight:700;flex:none">${i+1}</span>${t[0]}</div>`).join("")}
       <div class="meta" style="margin-top:26px"><div class="card tile"><small>Alcance</small><b>Sin tocar infraestructura</b></div></div>
@@ -278,13 +278,13 @@ slides.push(`<section class="slide">
 
 /* 3 copy */
 slides.push(wsSlide({n:1,title:"Copy y contenido",price:COPY,dur:"3 semanas",page:"3",svg:ILL.copy,
-  ctx:"Del contenido <b>global y traducido</b> a copy pensado para segmentos mexicanos.",
+  ctx:"Reescribir el contenido <b>global y traducido</b> para los segmentos que usan la tarjeta en México.",
   haremos:["Auditar y reescribir el wording","Escribir por segmento","Definir tono y voz de Visa México"],
   entregas:["Copy final para tecnología","Guía de tono","Pool de UX writers"]}));
 
 /* 4 ux */
 slides.push(wsSlide({n:2,title:"UX y flujos del sitio",price:UX,dur:"4 semanas",page:"4",svg:ILL.ux,
-  ctx:"Ordenar <b>4 tipos de beneficio</b> y quitar fricción, con cambios viables para tecnología. Incluye imágenes.",
+  ctx:"Ordenar los <b>4 tipos de beneficio</b> y quitar fricción con cambios que tecnología pueda hacer. Incluye imágenes.",
   haremos:["Reordenar la arquitectura de información","Separar registro y navegación","Definir imágenes y jerarquía visual"],
   entregas:["MVP negociable","Visión ideal","Wireframes y flujos"]}));
 
@@ -294,10 +294,10 @@ slides.push(`<section class="slide">
   <div class="split">
     <div>
       <div class="hd"><div class="num">3</div><h2>Validación con usuarios</h2></div>
-      <p class="ctx">Comprobar que <b>conceptos, secciones y propuesta de valor</b> se entienden. Dos rutas según el tiempo de reclutamiento.</p>
+      <p class="ctx">Revisar si usuarios reales entienden <b>los conceptos, las secciones y la propuesta de valor</b>. Hay dos rutas, según cuánto tarde el reclutamiento.</p>
       <div class="sec">Elige la ruta</div>
       <div class="card opt rec"><h3>A · Cara a cara</h3><p>Encuestas + entrevistas presenciales. Reclutamiento acelerado.</p><div class="pr">${mxn(RES_A)}<small>MXN + IVA</small></div></div>
-      <div class="card opt"><h3>B · Guerrilla</h3><p>Intercepts cortos, 150–200 respuestas. Sin reclutar.</p><div class="pr">${mxn(RES_B)}<small>MXN + IVA</small></div></div>
+      <div class="card opt"><h3>B · Guerrilla</h3><p>Encuestas cortas en la calle, 150 a 200 respuestas. Sin reclutar.</p><div class="pr">${mxn(RES_B)}<small>MXN + IVA</small></div></div>
       <div class="sec">Qué entregamos</div>${pills(["Hallazgos por sección","Recomendaciones priorizadas"])}
     </div>
     <div class="card ill">${ILL.research}</div>
@@ -325,12 +325,12 @@ slides.push(`<section class="slide">
   <div class="mile">
     <div style="left:0%"><b>18 dic</b>Presentación</div>
     <div style="left:22%"><b>21 dic</b>Arranque</div>
-    <div class="r" style="left:55%"><b>4–16 ene</b>Campo de research</div>
+    <div class="r" style="left:55%"><b>4 al 16 ene</b>Campo de research</div>
     <div class="r" style="left:77%"><b>23 ene</b>Hallazgos (ruta A)</div>
     <div class="g" style="left:100%"><b>31 ene</b>Solicitudes a tecnología</div>
   </div>
   <div class="legend"><span style="--c:#111">Diseño y producción</span><span style="--c:#E02020">Research</span><span style="--c:#C9C7C2">Preparación / ajuste</span><span style="--c:#1A9148">Entrega a Visa</span></div>
-  ${foot("Arranque propuesto 21 dic · 24 dic–1 ene con ritmo reducido","6")}
+  ${foot("Arranque propuesto 21 dic · del 24 dic al 1 ene con ritmo reducido","6")}
 </section>`);
 
 /* 7 inversión */
@@ -344,9 +344,9 @@ const scn = (cls,title,tot,res,resName) => {
 };
 slides.push(`<section class="slide">
   ${hdr("Inversión")}
-  <h2 style="margin-top:20px">Dos escenarios, una misma base</h2>
+  <h2 style="margin-top:20px">Inversión por escenario</h2>
   <div class="inv">${scn("rec","Escenario A · Cara a cara",totA,RES_A,"Research cara a cara")}${scn("","Escenario B · Guerrilla",totB,RES_B,"Encuestas de guerrilla")}</div>
-  <div class="when"><div class="card r"><b>Elige A si…</b>Visa confirma reclutamiento en diciembre y quiere entrevistas con profundidad.</div><div class="card"><b>Elige B si…</b>Visa prefiere cerrar hallazgos el 16 ene, con colchón y sin depender de reclutar.</div></div>
+  <div class="when"><div class="card r"><b>Elige A si…</b>Visa confirma el reclutamiento en diciembre y quiere entrevistas a profundidad.</div><div class="card"><b>Elige B si…</b>Visa prefiere cerrar hallazgos el 16 de enero, con colchón y sin depender del reclutamiento.</div></div>
   ${foot("Vigencia 30 días · Facturación vía agencia asignada por Visa","7")}
 </section>`);
 
