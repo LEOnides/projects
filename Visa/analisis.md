@@ -13,21 +13,35 @@
 5. Registro obligatorio incluso para ver contenido de marca (fricción).
 6. Campañas de media llevan tráfico, pero el usuario no se queda. "Cementerio" de landing pages sin inventario.
 
-## Workstreams (el brief habla de 3; tus notas listan 4 servicios → propongo 4)
-| # | Workstream | Origen | Precio (MXN + IVA) |
-|---|---|---|---|
-| 1 | Copy y contenido (wording tropicalizado, pool de UX writers) | Brief + notas | $95,000 |
-| 2 | Imagen hacia buyer persona (dirección visual y selección de imágenes) | Notas | $75,000 |
-| 3 | UX y flujos del sitio (MVP negociable + versión ideal, login/OTP, arquitectura de beneficios) | Brief + notas | $240,000 |
-| 4 | Validación con usuarios (encuestas + entrevistas CDMX/MTY/GDL) | Brief | $210,000 |
-| | **Total** | | **$620,000** |
+## Workstreams (alineados a los 3 que sugirió Visa)
+"Imagen hacia el buyer persona" se eliminó como workstream: las imágenes se absorben en UX.
 
-## Supuestos de precio (ajustables en `index.html`, arreglo `WS`)
-- Referencias propias: UX writing 2 semanas $40K; Dirección UX $150K/mes; Business design $420K.
-- Research incluye reclutamiento, incentivos, moderación y síntesis en 3 ciudades. Confirmar costo de reclutamiento/sala.
-- Si la contratación pasa por la agencia intermediaria, validar si agrega fee o margen.
+| # | Workstream | Precio (MXN + IVA) |
+|---|---|---|
+| 1 | Copy y contenido | $95,000 |
+| 2 | UX y flujos (incluye imágenes y jerarquía visual) | $240,000 |
+| 3A | Research cara a cara (reclutamiento acelerado) | $210,000 |
+| 3B | Encuestas de guerrilla | $110,000 |
+| | **Escenario A** (1+2+3A) | **$545,000** |
+| | **Escenario B** (1+2+3B) | **$445,000** |
+
+## Cómo llegar al 31 de enero (arranque propuesto 21-dic, 6 semanas)
+- **Copy:** borrador S1–S3, ajuste final con hallazgos S5.
+- **UX:** MVP + visión ideal S1–S4, ajustes S5.
+- **3A cara a cara:** reclutar S1–S2 (presionar a la agencia), campo S3–S4 (4–16 ene), síntesis S5 (cierra 23 ene). Riesgo: depende de reclutamiento en época decembrina.
+- **3B guerrilla:** diseño S1, campo S3, síntesis S4 (cierra 16 ene). Colchón de 2 semanas, sin depender de reclutamiento; menos profundidad.
+- Entrega de solicitudes a tecnología de Visa: S5–S6 (hasta 31 ene).
+
+## Supuestos de precio (ajustables en `index.html`, constantes al inicio del script)
+- $210K de research A se mantiene porque implica presionar al reclutamiento. $110K de B es estimación mía.
+- Referencias propias: UX writing 2 semanas $40K; Dirección UX $150K/mes.
+- Si la contratación pasa por la agencia intermediaria, validar fee o margen.
 - Todos los montos son **hipótesis** para revisar antes del viernes.
+
+## Look & feel
+Tokens de User First tomados de la propuesta Trafalgar: Fira Sans, fondo #F5F4F1, tarjetas blancas, acento rojo #E02020, logo en `assets/userfirst-logo.png`.
 
 ## Pendientes
 - Confirmar disponibilidad de participantes de research esta semana (acción tuya).
-- Decidir si "imagen/buyer persona" va como workstream propio o dentro de UX (aquí va propio por tu nota).
+- Confirmar con la agencia si el reclutamiento cara a cara es viable en diciembre-enero.
+- Decidir qué escenario recomendar el viernes (en el deck A va resaltado).

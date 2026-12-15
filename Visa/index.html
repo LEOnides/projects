@@ -4,188 +4,254 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Propuesta · visa.com.mx · User First</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+  /* Tokens tomados del look & feel User First (propuesta Trafalgar) */
   :root{
-    --navy:#0F1B4C; --navy2:#1A2A78; --gold:#F5B800; --ink:#0B1230; --paper:#F6F7FB;
-    --mute:#5B6490; --line:#DDE1F0; --white:#fff;
+    --bg:#F5F4F1; --card:#FFFFFF; --bg3:#EDECEA;
+    --border:rgba(0,0,0,.07); --border2:rgba(0,0,0,.13);
+    --ink:#111111; --muted:#555555; --subtle:#888888;
+    --accent:#E02020; --green:#1A9148; --amber:#C97000; --blue:#1B6FD8; --purple:#6040CC;
+    --font:'Fira Sans',system-ui,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html,body{height:100%;background:#0a0f2a;font-family:"Inter","Segoe UI",system-ui,sans-serif;color:var(--ink)}
+  html,body{height:100%;background:#d9d8d4;font-family:var(--font);color:var(--ink);-webkit-font-smoothing:antialiased}
   #viewport{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden}
   #deck{width:1280px;height:720px;position:relative;transform-origin:center;flex:none}
-  .slide{position:absolute;inset:0;background:var(--paper);display:none;overflow:hidden;padding:56px 64px}
+  .slide{position:absolute;inset:0;background:var(--bg);display:none;overflow:hidden;padding:44px 64px 0}
   .slide.on{display:block}
-  .dark{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff}
-  .tag{font-size:18px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mute)}
-  .dark .tag{color:#AEB8F0}
-  h1{font-size:68px;line-height:1.05;font-weight:800;letter-spacing:-.02em}
-  h2{font-size:48px;line-height:1.05;font-weight:800;letter-spacing:-.02em}
-  .foot{position:absolute;left:64px;right:64px;bottom:28px;display:flex;justify-content:space-between;font-size:16px;color:var(--mute)}
-  .dark .foot{color:#AEB8F0}
+
+  .top{display:flex;justify-content:space-between;align-items:center;height:36px}
+  .top img{height:30px}
+  .lab{font-size:18px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--subtle)}
+  .foot{position:absolute;left:64px;right:64px;bottom:24px;display:flex;justify-content:space-between;font-size:16px;color:var(--subtle)}
+  h1{font-size:76px;line-height:1.04;font-weight:800;letter-spacing:-.02em}
+  h2{font-size:52px;line-height:1.05;font-weight:700;letter-spacing:-.015em}
+  .red{color:var(--accent)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px}
 
   /* portada */
-  .cover h1{margin-top:150px;max-width:900px}
-  .cover h1 em{font-style:normal;color:var(--gold)}
-  .cover .chips{position:absolute;bottom:90px;left:64px;display:flex;gap:16px}
-  .chip{padding:14px 24px;border-radius:999px;border:2px solid rgba(255,255,255,.35);font-size:22px;font-weight:600}
+  .cover h1{margin-top:130px;max-width:1000px}
+  .cover .sub{margin-top:26px;font-size:28px;color:var(--muted);font-weight:400}
+  .cover .chips{position:absolute;left:64px;bottom:80px;display:flex;gap:14px}
+  .chip{padding:12px 24px;border-radius:999px;background:var(--card);border:1px solid var(--border2);font-size:22px;font-weight:600}
+  .chip i{font-style:normal;color:var(--accent);margin-right:8px}
 
   /* contexto */
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
-  .stat{background:#fff;border-radius:24px;padding:36px 32px;border:1px solid var(--line);height:360px;display:flex;flex-direction:column;justify-content:space-between}
-  .stat b{font-size:130px;line-height:1;font-weight:800;color:var(--navy2)}
-  .stat p{font-size:26px;line-height:1.25;font-weight:600}
-  .stat small{font-size:18px;color:var(--mute)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;overflow:hidden}
+  .stat{padding:40px 36px;height:330px;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--border)}
+  .stat:last-child{border:0}
+  .stat b{font-size:140px;line-height:1;font-weight:800;color:var(--accent)}
+  .stat p{font-size:28px;font-weight:600;line-height:1.2}
+  .stat small{font-size:20px;color:var(--subtle)}
 
   /* workstream */
-  .ws-head{display:flex;align-items:center;gap:28px}
-  .num{width:104px;height:104px;border-radius:28px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:56px;font-weight:800;flex:none}
-  .ws-head svg{width:56px;height:56px}
-  .ctx{margin-top:22px;font-size:24px;color:var(--mute);max-width:980px;line-height:1.3}
-  .ctx b{color:var(--ink)}
-  .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
-  .box{border-radius:24px;padding:28px 30px;height:300px}
-  .box.do{background:#fff;border:1px solid var(--line)}
-  .box.get{background:var(--navy);color:#fff}
-  .box h3{font-size:18px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px;color:var(--mute)}
-  .box.get h3{color:var(--gold)}
-  .item{display:flex;align-items:center;gap:16px;font-size:26px;font-weight:600;margin-bottom:16px;line-height:1.15}
-  .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;font-size:24px}
-  .do .ico{background:#E9ECFA}
-  .get .ico{background:rgba(245,184,0,.18)}
-  .price{position:absolute;right:64px;top:56px;text-align:right}
-  .price b{display:block;font-size:56px;font-weight:800;color:var(--navy2);line-height:1}
-  .price small{font-size:18px;color:var(--mute)}
-  .dur{display:inline-block;margin-top:10px;background:var(--gold);color:var(--ink);padding:6px 16px;border-radius:999px;font-weight:700;font-size:18px}
+  .price{position:absolute;right:64px;top:92px;text-align:right}
+  .price b{display:block;font-size:60px;font-weight:800;color:var(--accent);line-height:1}
+  .price small{font-size:18px;color:var(--subtle);text-transform:uppercase;letter-spacing:.08em}
+  .dur{display:inline-block;margin-top:10px;background:var(--ink);color:#fff;padding:6px 16px;border-radius:999px;font-weight:600;font-size:18px}
+  .ws-head{display:flex;align-items:center;gap:24px;margin-top:22px}
+  .num{width:84px;height:84px;border-radius:16px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:48px;font-weight:800;flex:none}
+  .ctx{margin-top:18px;font-size:26px;color:var(--muted);max-width:880px;line-height:1.3}
+  .ctx b{color:var(--ink);font-weight:600}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
+  .box{padding:26px 30px;height:300px}
+  .box.get{background:var(--ink);color:#fff;border:0}
+  .box h3{font-size:18px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px;color:var(--subtle);font-weight:600}
+  .box.get h3{color:#bbb}
+  .item{display:flex;align-items:center;gap:16px;font-size:26px;font-weight:500;margin-bottom:16px;line-height:1.15}
+  .ico{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;flex:none;font-size:23px;background:var(--bg3)}
+  .get .ico{background:rgba(255,255,255,.12)}
+
+  /* ux visual: 4 beneficios */
+  .ben{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+  .ben div{padding:14px 16px;border-radius:12px;background:var(--card);border:1px solid var(--border);font-size:20px;font-weight:600;border-left:5px solid var(--accent)}
+  .ben div:nth-child(2){border-left-color:var(--blue)}
+  .ben div:nth-child(3){border-left-color:var(--green)}
+  .ben div:nth-child(4){border-left-color:var(--amber)}
+
+  /* research opciones */
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
+  .opt{padding:28px 32px;height:430px;position:relative;display:flex;flex-direction:column}
+  .opt.rec{border:2px solid var(--accent)}
+  .opt .badge{position:absolute;top:-16px;left:28px;background:var(--accent);color:#fff;padding:4px 16px;border-radius:999px;font-weight:600;font-size:18px}
+  .opt h3{font-size:34px;font-weight:700;margin-top:4px}
+  .opt .p{font-size:52px;font-weight:800;margin:10px 0 2px}
+  .opt .p small{font-size:18px;font-weight:500;color:var(--subtle);letter-spacing:.06em}
+  .opt ul{list-style:none;margin-top:14px}
+  .opt li{font-size:24px;font-weight:500;margin-bottom:12px;display:flex;gap:12px;align-items:flex-start;line-height:1.2}
+  .opt li::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--accent);flex:none;margin-top:8px}
+  .opt .tag2{margin-top:auto;font-size:20px;color:var(--muted);border-top:1px solid var(--border2);padding-top:14px}
+  .opt .tag2 b{color:var(--ink)}
 
   /* timeline */
-  .gantt{margin-top:40px;display:grid;grid-template-columns:260px repeat(8,1fr);gap:10px 6px;align-items:center}
-  .gh{font-size:18px;color:var(--mute);text-align:center;font-weight:700}
-  .gl{font-size:24px;font-weight:700}
-  .bar{height:46px;border-radius:12px;background:var(--navy2)}
-  .bar.g{background:var(--gold)}
-  .bar.l{background:#9CA6E6}
-  .deadline{margin-top:34px;display:flex;align-items:center;gap:18px;font-size:24px;font-weight:600}
-  .deadline i{width:20px;height:20px;border-radius:50%;background:var(--gold);flex:none}
+  .gantt{margin-top:26px;padding:24px 32px}
+  .grow{display:grid;grid-template-columns:270px repeat(6,1fr);gap:0 6px;align-items:center;margin-bottom:12px}
+  .gh{font-size:18px;color:var(--subtle);text-align:center;font-weight:600;line-height:1.2}
+  .gl{font-size:22px;font-weight:600}
+  .bar{height:36px;border-radius:8px;background:var(--ink);color:#fff;font-size:16px;font-weight:600;display:flex;align-items:center;padding:0 12px;white-space:nowrap}
+  .bar.r{background:var(--accent)}
+  .bar.s{background:#BDBBB6;color:var(--ink)}
+  .bar.a{background:var(--green)}
+  .gsep{border-top:1px dashed var(--border2);margin:4px 0 14px}
+  .deadline{margin-top:16px;display:flex;align-items:center;gap:14px;font-size:22px;font-weight:600}
+  .deadline i{width:16px;height:16px;border-radius:50%;background:var(--accent);flex:none}
 
   /* inversion */
-  .inv{display:grid;grid-template-columns:1fr 360px;gap:40px;margin-top:36px}
-  .rows{display:flex;flex-direction:column;gap:20px}
-  .row{display:grid;grid-template-columns:300px 1fr 150px;gap:18px;align-items:center}
-  .row span{font-size:24px;font-weight:700}
-  .row .track{height:44px;border-radius:12px;background:#E6E9F7;overflow:hidden}
-  .row .fill{height:100%;background:var(--navy2);border-radius:12px}
-  .row em{font-style:normal;font-size:26px;font-weight:800;text-align:right}
-  .total{background:var(--navy);color:#fff;border-radius:28px;padding:36px 32px;display:flex;flex-direction:column;justify-content:center;height:360px}
-  .total small{font-size:18px;color:#AEB8F0;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
-  .total b{font-size:54px;line-height:1.05;color:var(--gold);margin:12px 0}
-  .total p{font-size:20px;color:#CFD5F7}
-  .nav{position:fixed;top:8px;right:14px;color:#8b93c4;font:14px system-ui;z-index:9}
+  .inv{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
+  .scn{padding:30px 32px;height:420px;display:flex;flex-direction:column}
+  .scn.rec{border:2px solid var(--accent)}
+  .scn h3{font-size:22px;letter-spacing:.1em;text-transform:uppercase;color:var(--subtle);font-weight:600}
+  .scn .big{font-size:76px;font-weight:800;line-height:1;margin:14px 0 4px}
+  .scn .big.red{color:var(--accent)}
+  .scn small{font-size:20px;color:var(--subtle)}
+  .scn .ln{display:flex;justify-content:space-between;font-size:26px;font-weight:500;padding:12px 0;border-bottom:1px solid var(--border)}
+  .scn .ln b{font-weight:700}
+  .scn .ln:last-of-type{border:0}
+  .scn .rows{margin-top:auto}
+
+  .nav{position:fixed;bottom:8px;right:12px;color:#777;font:13px system-ui;z-index:9}
   @media print{
     @page{size:1280px 720px;margin:0}
     html,body{background:#fff}
     #viewport{position:static;display:block}
     #deck{transform:none!important}
-    .slide{display:block!important;position:relative;page-break-after:always;break-after:page}
+    .slide{display:block!important;position:relative;page-break-after:always;break-after:page;height:720px}
     .nav{display:none}
   }
 </style>
 </head>
 <body>
 <div id="viewport"><div id="deck"></div></div>
-<div class="nav">← → para navegar · F para pantalla completa</div>
+<div class="nav">← → navegar · F pantalla completa</div>
 
 <script>
 /* ====== DATOS EDITABLES ====== */
 const IVA = 0.16;
-const WS = [
-  { n:1, short:"Copy", name:"Copy y contenido", price:95000, dur:"2–3 semanas",
-    ico:'<path d="M4 20h4L19 9l-4-4L4 16v4z M14 6l4 4" />',
-    ctx:"El sitio es <b>global y traducido</b>: vocabulario que no suena mexicano.",
-    do:[["✍️","Auditar y reescribir el wording"],["🎯","Copy por segmento mexicano"],["🧭","Guía de tono y voz"]],
-    get:[["📄","Copy final listo para tecnología"],["📘","Guía de tono y voz"],["👥","Pool de UX writers on demand"]] },
-  { n:2, short:"Imagen", name:"Imagen hacia el buyer persona", price:75000, dur:"2 semanas",
-    ico:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/>',
-    ctx:"Las imágenes son <b>genéricas</b>: no hablan con quien usa la tarjeta en México.",
-    do:[["🧑‍🤝‍🧑","Definir buyer personas"],["🖼️","Dirección visual de imágenes"],["🔄","Reemplazo por sección"]],
-    get:[["🗂️","Buyer personas (3–4)"],["🎨","Criterios y banco de imágenes"],["📍","Mapa de imagen por sección"]] },
-  { n:3, short:"UX y flujos", name:"UX y flujos del sitio", price:240000, dur:"3–4 semanas",
-    ico:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/>',
-    ctx:"<b>4 tipos de beneficio mezclados</b>, secciones confusas y registro obligatorio hasta para leer.",
-    do:[["🧱","Reordenar arquitectura de información"],["🔐","Rediseñar flujo de login / OTP"],["🧩","Versión MVP + versión ideal"]],
-    get:[["⚡","MVP negociable con tecnología"],["🌟","Visión ideal a largo plazo"],["📐","Wireframes y flujos priorizados"]] },
-  { n:4, short:"Research", name:"Validación con usuarios", price:210000, dur:"3–4 semanas",
-    ico:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/>',
-    ctx:"Antes de cambiar, <b>validar que se entiende</b>: conceptos, secciones y propuesta de valor.",
-    do:[["📊","Encuestas cuantitativas"],["🗣️","Entrevistas cara a cara"],["📍","CDMX · Monterrey · Guadalajara"]],
-    get:[["🧪","Hallazgos por concepto y sección"],["🎬","Highlights en video"],["✅","Recomendaciones priorizadas"]] }
-];
+const LOGO = "assets/userfirst-logo.png";
+const COPY = 95000, UX = 240000;
+const RES_A = 210000;   // research cara a cara completo (reclutamiento acelerado)
+const RES_B = 110000;   // alternativa: encuestas de guerrilla
 const mxn = v => "$" + v.toLocaleString("es-MX");
-const sub = WS.reduce((a,w)=>a+w.price,0);
+const totA = COPY+UX+RES_A, totB = COPY+UX+RES_B;
 
-/* ====== SLIDES ====== */
+const hdr = (lab) => `<div class="top"><img src="${LOGO}" alt="User First"><span class="lab">${lab}</span></div>`;
+const foot = (l,n) => `<div class="foot"><span>${l}</span><span>${n}</span></div>`;
+const items = a => a.map(d=>`<div class="item"><span class="ico">${d[0]}</span>${d[1]}</div>`).join("");
+
 const slides = [];
 
-slides.push(`<section class="slide dark cover">
-  <div class="tag">Propuesta · User First</div>
-  <h1>Un visa.com.mx que <em>suena y funciona</em> como México</h1>
-  <div class="chips">${WS.map(w=>`<div class="chip">${w.n} · ${w.short}</div>`).join("")}</div>
-  <div class="foot"><span>Visa México</span><span>Diciembre 2026</span></div>
+/* 1 portada */
+slides.push(`<section class="slide cover">
+  ${hdr("Propuesta · Diciembre 2026")}
+  <h1>Un visa.com.mx que <span class="red">suena y funciona</span> como México</h1>
+  <p class="sub">Copy · UX · Validación con usuarios — listo antes del 31 de enero</p>
+  <div class="chips"><div class="chip"><i>1</i>Copy y contenido</div><div class="chip"><i>2</i>UX y flujos</div><div class="chip"><i>3</i>Validación con usuarios</div></div>
+  ${foot("Visa México","1")}
 </section>`);
 
+/* 2 contexto */
 slides.push(`<section class="slide">
-  <div class="tag">Contexto</div>
-  <h2>Un sitio global tratando de hablarle a México</h2>
-  <div class="stats">
+  ${hdr("Contexto")}
+  <h2 style="margin-top:26px">Un sitio global tratando de hablarle a México</h2>
+  <div class="stats card">
     <div class="stat"><b>1</b><p>sitio global con contenido traducido</p><small>Vocabulario de otros mercados</small></div>
     <div class="stat"><b>4</b><p>tipos de beneficio sin organizar</p><small>Local · cashback · producto · extranjero</small></div>
     <div class="stat"><b>2</b><p>audiencias en el mismo espacio</p><small>Consumidor y negocios / emisores</small></div>
   </div>
-  <div class="foot"><span>Sin tocar infraestructura ni estructura base</span><span>2</span></div>
+  ${foot("Sin tocar infraestructura ni estructura base","2")}
 </section>`);
 
-WS.forEach((w,i)=>{
-  slides.push(`<section class="slide">
-  <div class="tag">Workstream ${w.n} de ${WS.length}</div>
-  <div class="price"><b>${mxn(w.price)}</b><small>MXN + IVA</small><br><span class="dur">${w.dur}</span></div>
-  <div class="ws-head" style="margin-top:14px">
-    <div class="num">${w.n}</div>
-    <h2>${w.name}</h2>
-  </div>
-  <p class="ctx">${w.ctx}</p>
+/* 3 copy */
+slides.push(`<section class="slide">
+  ${hdr("Workstream 1 de 3")}
+  <div class="price"><b>${mxn(COPY)}</b><small>MXN + IVA</small><br><span class="dur">3 semanas</span></div>
+  <div class="ws-head"><div class="num">1</div><h2>Copy y contenido</h2></div>
+  <p class="ctx">El sitio es <b>global y traducido</b>: vocabulario que no suena mexicano y mensajes que no distinguen a quién le hablan.</p>
   <div class="cols">
-    <div class="box do"><h3>Qué haremos</h3>${w.do.map(d=>`<div class="item"><span class="ico">${d[0]}</span>${d[1]}</div>`).join("")}</div>
-    <div class="box get"><h3>Qué entregamos</h3>${w.get.map(d=>`<div class="item"><span class="ico">${d[0]}</span>${d[1]}</div>`).join("")}</div>
+    <div class="box card"><h3>Qué haremos</h3>${items([["✍️","Auditar y reescribir el wording"],["🎯","Copy por segmento mexicano"],["🎙️","Definir tono y voz"]])}</div>
+    <div class="box card get"><h3>Qué entregamos</h3>${items([["📄","Copy final listo para tecnología"],["📘","Guía de tono y voz"],["👥","Pool de UX writers on demand"]])}</div>
   </div>
-  <div class="foot"><span>User First · Visa México</span><span>${i+3}</span></div>
-</section>`);
-});
-
-/* gantt: 8 semanas, [inicio, largo] */
-const plan = [[0,3,"g"],[0,2,"l"],[1,4,""],[1,4,"l"]];
-slides.push(`<section class="slide">
-  <div class="tag">Tiempos</div>
-  <h2>Todo listo para la ventana de enero</h2>
-  <div class="gantt">
-    <div></div>${["S1","S2","S3","S4","S5","S6","S7","S8"].map(s=>`<div class="gh">${s}</div>`).join("")}
-    ${WS.map((w,i)=>`<div class="gl">${w.n} · ${w.short}</div>` +
-      Array.from({length:8},(_,c)=>{
-        const [s,l,cls]=plan[i];
-        return c===s ? `<div class="bar ${cls}" style="grid-column:span ${l}"></div>` : (c>s && c<s+l ? "" : "<div></div>");
-      }).join("")).join("")}
-  </div>
-  <div class="deadline"><i></i>Solicitudes de cambio a tecnología de Visa: enero · el research cierra entre 1ª y 2ª semana de enero</div>
-  <div class="foot"><span>S1 = arranque tras aprobación · fechas por confirmar</span><span>7</span></div>
+  ${foot("User First · Visa México","3")}
 </section>`);
 
-const max = Math.max(...WS.map(w=>w.price));
+/* 4 ux */
 slides.push(`<section class="slide">
-  <div class="tag">Inversión</div>
-  <h2>Cuatro workstreams, una inversión</h2>
+  ${hdr("Workstream 2 de 3")}
+  <div class="price"><b>${mxn(UX)}</b><small>MXN + IVA</small><br><span class="dur">4 semanas</span></div>
+  <div class="ws-head"><div class="num">2</div><h2>UX y flujos del sitio</h2></div>
+  <p class="ctx"><b>4 tipos de beneficio mezclados</b>, secciones confusas y registro obligatorio hasta para leer. Incluye imágenes y jerarquía visual.</p>
+  <div class="ben"><div>Ofertas locales</div><div>Cashback en el extranjero</div><div>Beneficios de producto</div><div>Ofertas en otros países</div></div>
+  <div class="cols" style="margin-top:20px">
+    <div class="box card" style="height:262px"><h3>Qué haremos</h3>${items([["🧱","Reordenar la arquitectura"],["🔐","Separar registro y navegación"],["🖼️","Imágenes y jerarquía visual"]])}</div>
+    <div class="box card get" style="height:262px"><h3>Qué entregamos</h3>${items([["⚡","MVP negociable con tecnología"],["🌟","Visión ideal a largo plazo"],["📐","Wireframes y flujos priorizados"]])}</div>
+  </div>
+  ${foot("User First · Visa México","4")}
+</section>`);
+
+/* 5 research */
+slides.push(`<section class="slide">
+  ${hdr("Workstream 3 de 3")}
+  <div class="ws-head" style="margin-top:14px"><div class="num">3</div><h2>Validación con usuarios: dos rutas</h2></div>
+  <div class="opts">
+    <div class="opt card rec"><span class="badge">Mayor profundidad</span>
+      <h3>A · Research cara a cara</h3>
+      <div class="p">${mxn(RES_A)}<small> MXN + IVA</small></div>
+      <ul><li>Encuestas + entrevistas presenciales</li><li>CDMX · Monterrey · Guadalajara</li><li>Generaciones y tipos de tarjeta</li></ul>
+      <div class="tag2"><b>Condición:</b> reclutamiento acelerado, confirmado en diciembre</div>
+    </div>
+    <div class="opt card"><span class="badge" style="background:var(--ink)">Más ágil</span>
+      <h3>B · Encuestas de guerrilla</h3>
+      <div class="p">${mxn(RES_B)}<small> MXN + IVA</small></div>
+      <ul><li>Intercepts cortos en puntos de alto tráfico</li><li>Mismas 3 ciudades, 150–200 respuestas</li><li>Sin depender de reclutamiento</li></ul>
+      <div class="tag2"><b>Resultado:</b> validación rápida de conceptos, con menos profundidad</div>
+    </div>
+  </div>
+  ${foot("Ambas validan conceptos, secciones y propuesta de valor","5")}
+</section>`);
+
+/* 6 timeline (6 semanas: 21-dic → 31-ene) */
+const wk = ["21 dic","28 dic","4 ene","11 ene","18 ene","25 ene"];
+const row = (label, cells) => `<div class="gl">${label}</div>` + cells;
+const bar = (s,l,txt,cls="") => `<div class="bar ${cls}" style="grid-row:1;grid-column:${s+2}/span ${l}">${txt}</div>`;
+const ganttRow = (label, bars) => {
+  // bars: array of [start,len,text,cls]; fill with empty cells via grid-column placement
+  return `<div class="grow"><div class="gl" style="grid-column:1;grid-row:1">${label}</div>` + bars.map(b=>bar(...b)).join("") + `</div>`;
+};
+slides.push(`<section class="slide">
+  ${hdr("Tiempos")}
+  <h2 style="margin-top:16px">Cómo llegamos al 31 de enero</h2>
+  <div class="gantt card">
+    <div class="grow"><div></div>${wk.map(w=>`<div class="gh">${w}</div>`).join("")}</div>
+    ${ganttRow("1 · Copy",[[0,3,"Borrador"],[4,1,"Ajuste final","s"]])}
+    ${ganttRow("2 · UX y flujos",[[0,4,"MVP + visión ideal"],[4,1,"Ajustes","s"]])}
+    <div class="gsep"></div>
+    ${ganttRow("3A · Cara a cara",[[0,2,"Reclutar","s"],[2,2,"Campo","r"],[4,1,"Síntesis","r"]])}
+    ${ganttRow("3B · Guerrilla",[[0,1,"Diseño","s"],[2,1,"Campo","r"],[3,1,"Síntesis","r"]])}
+    <div class="gsep"></div>
+    ${ganttRow("Solicitudes a tecnología",[[4,2,"Entrega a Visa","a"]])}
+  </div>
+  <div class="deadline"><i></i>Ruta A cierra hallazgos el 23 ene · Ruta B el 16 ene, con 2 semanas de colchón</div>
+  ${foot("Arranque propuesto 21 dic · semanas del 24 dic al 1 ene con ritmo reducido","6")}
+</section>`);
+
+/* 7 inversion */
+slides.push(`<section class="slide">
+  ${hdr("Inversión")}
+  <h2 style="margin-top:16px">Dos escenarios, una misma base</h2>
   <div class="inv">
-    <div class="rows">${WS.map(w=>`<div class="row"><span>${w.n} · ${w.name}</span><div class="track"><div class="fill" style="width:${w.price/max*100}%"></div></div><em>${mxn(w.price)}</em></div>`).join("")}</div>
-    <div class="total"><small>Total</small><b>${mxn(sub)}</b><p>MXN + IVA<br>${mxn(Math.round(sub*(1+IVA)))} con IVA</p></div>
+    <div class="scn card rec"><h3>Escenario A · Cara a cara</h3>
+      <div class="big red">${mxn(totA)}</div><small>MXN + IVA · ${mxn(Math.round(totA*(1+IVA)))} con IVA</small>
+      <div class="rows"><div class="ln"><span>Copy y contenido</span><b>${mxn(COPY)}</b></div><div class="ln"><span>UX y flujos</span><b>${mxn(UX)}</b></div><div class="ln"><span>Research cara a cara</span><b>${mxn(RES_A)}</b></div></div>
+    </div>
+    <div class="scn card"><h3>Escenario B · Guerrilla</h3>
+      <div class="big">${mxn(totB)}</div><small>MXN + IVA · ${mxn(Math.round(totB*(1+IVA)))} con IVA</small>
+      <div class="rows"><div class="ln"><span>Copy y contenido</span><b>${mxn(COPY)}</b></div><div class="ln"><span>UX y flujos</span><b>${mxn(UX)}</b></div><div class="ln"><span>Encuestas de guerrilla</span><b>${mxn(RES_B)}</b></div></div>
+    </div>
   </div>
-  <div class="foot"><span>Vigencia 30 días · Facturación vía agencia asignada por Visa</span><span>8</span></div>
+  ${foot("Vigencia 30 días · Facturación vía agencia asignada por Visa","7")}
 </section>`);
 
 /* ====== MOTOR ====== */
