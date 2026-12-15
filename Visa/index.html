@@ -140,8 +140,9 @@
   @media print{
     @page{size:1280px 720px;margin:0}
     html,body{background:#fff}
-    #viewport{position:static;display:block}
-    #deck{transform:none!important}
+    #viewport{position:static;display:block;overflow:visible}
+    html,body{height:auto}
+    #deck{transform:none!important;height:auto!important}
     .slide{display:block!important;position:relative;page-break-after:always;break-after:page;height:720px}
     .nav{display:none}
   }
