@@ -25,11 +25,11 @@
 | | **Escenario A** (1+2+3A) | **$545,000** |
 | | **Escenario B** (1+2+3B) | **$445,000** |
 
-## Cómo llegar al 31 de enero (arranque propuesto 21-dic, 6 semanas)
+## Cómo llegar al 31 de enero (arranque propuesto 22-dic, 6 semanas)
 - **Copy:** borrador S1 a S3, ajuste final con hallazgos S5.
 - **UX:** MVP + visión ideal S1 a S4, ajustes S5.
-- **3A cara a cara:** reclutar S1 a S2 (presionar a la agencia), campo S3 a S4 (4-16 ene), síntesis S5 (cierra 23 ene). Riesgo: depende de reclutamiento en época decembrina.
-- **3B guerrilla:** diseño S1, campo S3, síntesis S4 (cierra 16 ene). Colchón de 2 semanas, sin depender de reclutamiento; menos profundidad.
+- **3A cara a cara:** reclutar S1 a S2 (presionar a la agencia), campo S3 a S4 (5 al 15 ene), síntesis S5 (cierra 23 ene). Riesgo: depende de reclutamiento en época decembrina.
+- **3B guerrilla:** diseño S1, campo S3, síntesis S4 (cierra 15 ene). Colchón de 2 semanas, sin depender de reclutamiento; menos profundidad.
 - Entrega de solicitudes a tecnología de Visa: S5-S6 (hasta 31 ene).
 
 ## Supuestos de precio (ajustables en `index.html`, constantes al inicio del script)
