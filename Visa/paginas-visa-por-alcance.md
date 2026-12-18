@@ -1,182 +1,686 @@
-# Páginas de visa.com.mx por alcance del proyecto
+# Páginas de visa.com.mx: alcance y contenido
 
-Fuente: https://www.visa.com.mx/sitemap.xml, consultado el 18 dic 2026. 642 URLs únicas; las 642 respondieron HTTP 200 sin redirección en la muestra revisada (las primeras 60) y 200 en todas al seguir redirecciones.
+Fuente: https://www.visa.com.mx/sitemap.xml, revisado el 18 dic 2026. 642 URLs únicas.
 
-## 1. Beneficios y promociones (38)
+**Cómo se midió el contenido:** descargué el HTML de cada URL y conté las palabras del cuerpo de la página, sin menú ni pie. Estados: **Sin contenido** (menos de 20 palabras), **Poco contenido** (20 a 79), **Con contenido** (80 o más), **Error 404** (redirige a la página de error).
 
-- https://www.visa.com.mx/pague-con-visa/portal-beneficios.html
-- https://www.visa.com.mx/pague-con-visa/promociones-amikoo.html
-- https://www.visa.com.mx/pague-con-visa/promociones.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/beneficios/visa-infinite-lounge-t1.html
-- https://www.visa.com.mx/patrocinios-y-promociones.html
-- https://www.visa.com.mx/promociones/beneficios-affluent.html
-- https://www.visa.com.mx/promociones/beneficios-visa-espana.html
-- https://www.visa.com.mx/promociones/cinemex.html
-- https://www.visa.com.mx/promociones/cinepolis-mexico.html
-- https://www.visa.com.mx/promociones/cinepolis.html
-- https://www.visa.com.mx/promociones/terminos-condiciones-89-convencion-bancaria.html
-- https://www.visa.com.mx/promociones/visa-beneficios-viajes.html
-- https://www.visa.com.mx/promociones/visa-fundacion-abm-mexico-vs-portugal-terminos-condiciones.html
-- https://www.visa.com.mx/promociones/visa-holiday-deals.html
-- https://www.visa.com.mx/travel-with-visa/dynamic-currency-conversion.html
-- https://www.visa.com.mx/visa-club.html
-- https://www.visa.com.mx/visa-club/cashback-usa.html
-- https://www.visa.com.mx/visa-club/cashback.html
-- https://www.visa.com.mx/visa-club/como-participar-2.html
-- https://www.visa.com.mx/visa-club/como-participar.html
-- https://www.visa.com.mx/visa-club/ofertas-en-mexico-2.html
-- https://www.visa.com.mx/visa-club/ofertas-en-mexico-compras.html
-- https://www.visa.com.mx/visa-club/ofertas-en-mexico-entretenimiento-recreacion.html
-- https://www.visa.com.mx/visa-club/ofertas-en-mexico-proteccion-seguros.html
-- https://www.visa.com.mx/visa-club/ofertas-en-mexico-restaurantes.html
-- https://www.visa.com.mx/visa-club/ofertas-en-mexico-tecnologia.html
-- https://www.visa.com.mx/visa-club/ofertas-en-mexico.html
-- https://www.visa.com.mx/visa-club/ofertas-entretenimiento-y-recreacion.html
-- https://www.visa.com.mx/visa-club/ofertas-flash-en-mexico.html
-- https://www.visa.com.mx/visa-club/ofertas-internacionales.html
-- https://www.visa.com.mx/visa-club/ofertas-internacionales/espana.html
-- https://www.visa.com.mx/visa-club/ofertas-internacionales/estados-unidos.html
-- https://www.visa.com.mx/visa-club/ofertas-proteccion-pymes.html
-- https://www.visa.com.mx/visa-club/ofertas-proteccion-seguros.html
-- https://www.visa.com.mx/visa-club/small-business.html
-- https://www.visa.com.mx/visa-club/terminos-y-condiciones.html
-- https://www.visa.com.mx/visa-club/tiendas-en-linea.html
-- https://www.visa.com.mx/visa-club/viajes-y-turismo.html
+**Límite:** solo veo lo que el servidor entrega en el HTML. Si una página arma su contenido con JavaScript en el navegador (por ejemplo las ofertas de Visa Club), puede aparecer aquí con poco o nada de texto aunque se vea completa en pantalla. Conviene confirmar esos casos abriéndolos.
 
-## 2. Productos: tarjetas y cómo pedirlas (33)
+## Resumen
 
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/prepaga-travel-money.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-classic-credito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-classic-debito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-gold-credito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-gold-debito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-infinite-credito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-infinite-debito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-platinum-credito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-platinum-debito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-signature-credito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-signature-debito.html
-- https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-sin-contacto.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/credito.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/credito/costco-banamex.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/credito/costco-citibanamex.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/credito/visa-classic-credito.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/credito/visa-gold-credito.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/debito.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/debito/visa-debito-classic.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/debito/visa-gold-debito.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/preguntas-frecuentes.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-beneficios-empleados.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-incentivos.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-nomina-salarios.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-regalo.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-travel-money.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-uso-general.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/visa-infinite.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/visa-platinum.html
-- https://www.visa.com.mx/pague-con-visa/tarjetas/visa-signature.html
+| Alcance | Páginas | Con contenido | Poco contenido | Sin contenido | Error 404 |
+|---|---|---|---|---|---|
+| 1. Beneficios y promociones | 38 | 18 (47%) | 13 (34%) | 7 (18%) | 0 |
+| 2. Productos: tarjetas y cómo pedirlas | 33 | 23 (70%) | 8 (24%) | 2 (6%) | 0 |
+| 3. Cómo usarlos y dónde pagar | 23 | 19 (83%) | 1 (4%) | 3 (13%) | 0 |
+| 4. Soporte y seguridad del consumidor | 12 | 10 (83%) | 1 (8%) | 1 (8%) | 0 |
+| 5. Fuera de alcance (corporativo, negocios, socios, prensa y otras) | 536 | 484 (90%) | 14 (3%) | 36 (7%) | 2 |
+| **Total** | 642 | 554 (86%) | 37 (6%) | 49 (8%) | 2 |
+| **Alcance de consumidor (1 a 4)** | 106 | 70 (66%) | 23 (22%) | 13 (12%) | 0 |
 
-## 3. Cómo usarlos y dónde pagar (23)
+## 1. Beneficios y promociones
 
-- https://www.visa.com.mx/pague-con-visa.html
-- https://www.visa.com.mx/pague-con-visa/bill-payments.html
-- https://www.visa.com.mx/pague-con-visa/checkout-faq.html
-- https://www.visa.com.mx/pague-con-visa/checkout.html
-- https://www.visa.com.mx/pague-con-visa/ecommerce.html
-- https://www.visa.com.mx/pague-con-visa/ecommerce/tips-compras.html
-- https://www.visa.com.mx/pague-con-visa/pagos-sin-contacto.html
-- https://www.visa.com.mx/pague-con-visa/pagos-sin-contacto/pagos-sin-contacto.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/apple-pay.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/formas-de-pago.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/purchase-alerts.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/purchase-alerts/faq.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/samsung-pay.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/tarjetas-chip.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/visa-sensory-branding-for-consumers.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/visa-sensory-branding.html
-- https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/wearables.html
-- https://www.visa.com.mx/products/click-to-pay/consumers.html
-- https://www.visa.com.mx/sincontacto.html
-- https://www.visa.com.mx/sincontacto/compras-en-linea.html
-- https://www.visa.com.mx/sincontacto/supermercados-sin-contacto.html
-- https://www.visa.com.mx/sincontacto/visa-sin-contacto.html
+| Estado | Palabras | URL |
+|---|---|---|
+| Con contenido | 418 | https://www.visa.com.mx/pague-con-visa/portal-beneficios.html |
+| Con contenido | 490 | https://www.visa.com.mx/pague-con-visa/promociones-amikoo.html |
+| Con contenido | 928 | https://www.visa.com.mx/pague-con-visa/tarjetas/beneficios/visa-infinite-lounge-t1.html |
+| Con contenido | 148 | https://www.visa.com.mx/patrocinios-y-promociones.html |
+| Con contenido | 219 | https://www.visa.com.mx/promociones/beneficios-affluent.html |
+| Con contenido | 255 | https://www.visa.com.mx/promociones/cinemex.html |
+| Con contenido | 89 | https://www.visa.com.mx/promociones/cinepolis-mexico.html |
+| Con contenido | 122 | https://www.visa.com.mx/promociones/cinepolis.html |
+| Con contenido | 2423 | https://www.visa.com.mx/promociones/terminos-condiciones-89-convencion-bancaria.html |
+| Con contenido | 173 | https://www.visa.com.mx/promociones/visa-beneficios-viajes.html |
+| Con contenido | 2338 | https://www.visa.com.mx/promociones/visa-fundacion-abm-mexico-vs-portugal-terminos-condiciones.html |
+| Con contenido | 213 | https://www.visa.com.mx/promociones/visa-holiday-deals.html |
+| Con contenido | 331 | https://www.visa.com.mx/travel-with-visa/dynamic-currency-conversion.html |
+| Con contenido | 435 | https://www.visa.com.mx/visa-club.html |
+| Con contenido | 102 | https://www.visa.com.mx/visa-club/cashback.html |
+| Con contenido | 274 | https://www.visa.com.mx/visa-club/como-participar.html |
+| Con contenido | 88 | https://www.visa.com.mx/visa-club/small-business.html |
+| Con contenido | 5525 | https://www.visa.com.mx/visa-club/terminos-y-condiciones.html |
+| Poco contenido | 38 | https://www.visa.com.mx/promociones/beneficios-visa-espana.html |
+| Poco contenido | 32 | https://www.visa.com.mx/visa-club/cashback-usa.html |
+| Poco contenido | 54 | https://www.visa.com.mx/visa-club/como-participar-2.html |
+| Poco contenido | 20 | https://www.visa.com.mx/visa-club/ofertas-en-mexico-2.html |
+| Poco contenido | 20 | https://www.visa.com.mx/visa-club/ofertas-en-mexico-entretenimiento-recreacion.html |
+| Poco contenido | 20 | https://www.visa.com.mx/visa-club/ofertas-en-mexico-proteccion-seguros.html |
+| Poco contenido | 20 | https://www.visa.com.mx/visa-club/ofertas-en-mexico-restaurantes.html |
+| Poco contenido | 20 | https://www.visa.com.mx/visa-club/ofertas-en-mexico.html |
+| Poco contenido | 46 | https://www.visa.com.mx/visa-club/ofertas-internacionales.html |
+| Poco contenido | 71 | https://www.visa.com.mx/visa-club/ofertas-internacionales/espana.html |
+| Poco contenido | 72 | https://www.visa.com.mx/visa-club/ofertas-internacionales/estados-unidos.html |
+| Poco contenido | 24 | https://www.visa.com.mx/visa-club/tiendas-en-linea.html |
+| Poco contenido | 47 | https://www.visa.com.mx/visa-club/viajes-y-turismo.html |
+| Sin contenido | 1 | https://www.visa.com.mx/pague-con-visa/promociones.html |
+| Sin contenido | 14 | https://www.visa.com.mx/visa-club/ofertas-en-mexico-compras.html |
+| Sin contenido | 14 | https://www.visa.com.mx/visa-club/ofertas-en-mexico-tecnologia.html |
+| Sin contenido | 14 | https://www.visa.com.mx/visa-club/ofertas-entretenimiento-y-recreacion.html |
+| Sin contenido | 11 | https://www.visa.com.mx/visa-club/ofertas-flash-en-mexico.html |
+| Sin contenido | 14 | https://www.visa.com.mx/visa-club/ofertas-proteccion-pymes.html |
+| Sin contenido | 14 | https://www.visa.com.mx/visa-club/ofertas-proteccion-seguros.html |
 
-## 4. Soporte y seguridad del consumidor (12)
+## 2. Productos: tarjetas y cómo pedirlas
 
-- https://www.visa.com.mx/la-diferencia-visa/seguridad.html
-- https://www.visa.com.mx/la-diferencia-visa/seguridad/prevencion-fraude.html
-- https://www.visa.com.mx/la-diferencia-visa/seguridad/visa-token-benefits.html
-- https://www.visa.com.mx/soporte.html
-- https://www.visa.com.mx/soporte/consulta-de-saldo.html
-- https://www.visa.com.mx/soporte/consumidores.html
-- https://www.visa.com.mx/soporte/consumidores/normas-politica-visa.html
-- https://www.visa.com.mx/soporte/consumidores/perdida-robo-tarjeta.html
-- https://www.visa.com.mx/soporte/consumidores/seguridad.html
-- https://www.visa.com.mx/soporte/consumidores/seguridad/prevencion-fraude-digital.html
-- https://www.visa.com.mx/soporte/consumidores/viajes.html
-- https://www.visa.com.mx/soporte/consumidores/viajes/exchange-rate-calculator.html
+| Estado | Palabras | URL |
+|---|---|---|
+| Con contenido | 145 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-classic-credito.html |
+| Con contenido | 135 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-classic-debito.html |
+| Con contenido | 87 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-gold-credito.html |
+| Con contenido | 229 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-sin-contacto.html |
+| Con contenido | 345 | https://www.visa.com.mx/pague-con-visa/tarjetas/credito.html |
+| Con contenido | 2131 | https://www.visa.com.mx/pague-con-visa/tarjetas/credito/costco-banamex.html |
+| Con contenido | 2175 | https://www.visa.com.mx/pague-con-visa/tarjetas/credito/costco-citibanamex.html |
+| Con contenido | 198 | https://www.visa.com.mx/pague-con-visa/tarjetas/credito/visa-classic-credito.html |
+| Con contenido | 205 | https://www.visa.com.mx/pague-con-visa/tarjetas/credito/visa-gold-credito.html |
+| Con contenido | 247 | https://www.visa.com.mx/pague-con-visa/tarjetas/debito.html |
+| Con contenido | 206 | https://www.visa.com.mx/pague-con-visa/tarjetas/debito/visa-debito-classic.html |
+| Con contenido | 224 | https://www.visa.com.mx/pague-con-visa/tarjetas/debito/visa-gold-debito.html |
+| Con contenido | 339 | https://www.visa.com.mx/pague-con-visa/tarjetas/preguntas-frecuentes.html |
+| Con contenido | 332 | https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas.html |
+| Con contenido | 428 | https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-beneficios-empleados.html |
+| Con contenido | 142 | https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-incentivos.html |
+| Con contenido | 364 | https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-nomina-salarios.html |
+| Con contenido | 328 | https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-regalo.html |
+| Con contenido | 544 | https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-travel-money.html |
+| Con contenido | 365 | https://www.visa.com.mx/pague-con-visa/tarjetas/prepagas/visa-uso-general.html |
+| Con contenido | 229 | https://www.visa.com.mx/pague-con-visa/tarjetas/visa-infinite.html |
+| Con contenido | 234 | https://www.visa.com.mx/pague-con-visa/tarjetas/visa-platinum.html |
+| Con contenido | 228 | https://www.visa.com.mx/pague-con-visa/tarjetas/visa-signature.html |
+| Poco contenido | 28 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/prepaga-travel-money.html |
+| Poco contenido | 43 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-gold-debito.html |
+| Poco contenido | 43 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-infinite-credito.html |
+| Poco contenido | 60 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-infinite-debito.html |
+| Poco contenido | 72 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-platinum-credito.html |
+| Poco contenido | 43 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-platinum-debito.html |
+| Poco contenido | 25 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-signature-credito.html |
+| Poco contenido | 24 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta/visa-signature-debito.html |
+| Sin contenido | 0 | https://www.visa.com.mx/pague-con-visa/solicita-tu-tarjeta.html |
+| Sin contenido | 0 | https://www.visa.com.mx/pague-con-visa/tarjetas.html |
 
-## Fuera de alcance (corporativo, negocios, socios, prensa) (536)
+## 3. Cómo usarlos y dónde pagar
 
-- acerca-de-visa: 219
-- dirija-su-negocio: 100
-- asociandose-con-nosotros: 79
-- supporting-info: 47
-- la-diferencia-visa: 20
-- products: 20
-- soluciones: 13
-- legal: 7
-- our-purpose: 7
-- services: 6
-- soporte: 3
-- common: 2
-- : 1
-- audiences: 1
-- contactar-a-visa: 1
-- covid-19: 1
-- fiwcqualifier: 1
-- global: 1
-- mtt: 1
-- resilient-cities: 1
-- sitemap: 1
-- sitemap_msm_moved: 1
-- sponsorships-promotions: 1
-- thank-you-page: 1
-- topics: 1
+| Estado | Palabras | URL |
+|---|---|---|
+| Con contenido | 3241 | https://www.visa.com.mx/pague-con-visa/checkout-faq.html |
+| Con contenido | 803 | https://www.visa.com.mx/pague-con-visa/checkout.html |
+| Con contenido | 353 | https://www.visa.com.mx/pague-con-visa/ecommerce.html |
+| Con contenido | 137 | https://www.visa.com.mx/pague-con-visa/ecommerce/tips-compras.html |
+| Con contenido | 1017 | https://www.visa.com.mx/pague-con-visa/pagos-sin-contacto/pagos-sin-contacto.html |
+| Con contenido | 483 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/apple-pay.html |
+| Con contenido | 287 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/formas-de-pago.html |
+| Con contenido | 251 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/purchase-alerts.html |
+| Con contenido | 713 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/purchase-alerts/faq.html |
+| Con contenido | 287 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/samsung-pay.html |
+| Con contenido | 341 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/tarjetas-chip.html |
+| Con contenido | 195 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/visa-sensory-branding-for-consumers.html |
+| Con contenido | 250 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/visa-sensory-branding.html |
+| Con contenido | 716 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas/wearables.html |
+| Con contenido | 803 | https://www.visa.com.mx/products/click-to-pay/consumers.html |
+| Con contenido | 171 | https://www.visa.com.mx/sincontacto.html |
+| Con contenido | 424 | https://www.visa.com.mx/sincontacto/compras-en-linea.html |
+| Con contenido | 173 | https://www.visa.com.mx/sincontacto/supermercados-sin-contacto.html |
+| Con contenido | 1210 | https://www.visa.com.mx/sincontacto/visa-sin-contacto.html |
+| Poco contenido | 64 | https://www.visa.com.mx/pague-con-visa/bill-payments.html |
+| Sin contenido | 0 | https://www.visa.com.mx/pague-con-visa.html |
+| Sin contenido | 0 | https://www.visa.com.mx/pague-con-visa/pagos-sin-contacto.html |
+| Sin contenido | 0 | https://www.visa.com.mx/pague-con-visa/tecnologias-presentadas.html |
 
-Muestra de acerca-de-visa y dirija-su-negocio:
+## 4. Soporte y seguridad del consumidor
 
-- https://www.visa.com.mx/acerca-de-visa/innovation-centers.html
-- https://www.visa.com.mx/acerca-de-visa/innovation-centers/cemea.html
-- https://www.visa.com.mx/acerca-de-visa/innovation-centers/dubai.html
-- https://www.visa.com.mx/acerca-de-visa/innovation-centers/miami.html
-- https://www.visa.com.mx/acerca-de-visa/innovation-centers/san-francisco.html
-- https://www.visa.com.mx/acerca-de-visa/innovation-centers/singapur.html
-- https://www.visa.com.mx/acerca-de-visa/sala-de-noticias.html
-- https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/media-kits.html
-- https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/media-kits/cybersource.html
-- https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa.html
-- https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/-visa-adquirira-participacion-mayoritaria-en-prosa-para-acelerar.html
-- https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/-visa-to-acquire-a-majority-interest-in-prosa-to-accelerate-digi.html
-- https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/30-anos-de-ia-y-seguimos-contando.html
-- https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/acceso-prioritario-fifa-26-tarjetahabientes-visa.html
-- https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/aceleracion-digital.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/beneficios.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/compras-institucionales.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/control-y-cumplimiento.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/detail-news.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/herramienta-de-reserva.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/news-compliance-strategy.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/news-procure-to-pay.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/news-travel-booking-tool.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/procure-to-pay.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/procesamiento-directo.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/solicita-tu-tarjeta.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/solicita-tu-tarjeta/corporativa.html
-- https://www.visa.com.mx/dirija-su-negocio/corporaciones/solicita-tu-tarjeta/debito-corporativa.html
+| Estado | Palabras | URL |
+|---|---|---|
+| Con contenido | 287 | https://www.visa.com.mx/la-diferencia-visa/seguridad.html |
+| Con contenido | 287 | https://www.visa.com.mx/la-diferencia-visa/seguridad/prevencion-fraude.html |
+| Con contenido | 513 | https://www.visa.com.mx/la-diferencia-visa/seguridad/visa-token-benefits.html |
+| Con contenido | 1482 | https://www.visa.com.mx/soporte.html |
+| Con contenido | 255 | https://www.visa.com.mx/soporte/consulta-de-saldo.html |
+| Con contenido | 338 | https://www.visa.com.mx/soporte/consumidores/normas-politica-visa.html |
+| Con contenido | 765 | https://www.visa.com.mx/soporte/consumidores/perdida-robo-tarjeta.html |
+| Con contenido | 1054 | https://www.visa.com.mx/soporte/consumidores/seguridad.html |
+| Con contenido | 549 | https://www.visa.com.mx/soporte/consumidores/seguridad/prevencion-fraude-digital.html |
+| Con contenido | 542 | https://www.visa.com.mx/soporte/consumidores/viajes.html |
+| Poco contenido | 49 | https://www.visa.com.mx/soporte/consumidores/viajes/exchange-rate-calculator.html |
+| Sin contenido | 0 | https://www.visa.com.mx/soporte/consumidores.html |
+
+## 5. Fuera de alcance (corporativo, negocios, socios, prensa y otras)
+
+| Estado | Palabras | URL |
+|---|---|---|
+| Con contenido | 160 | https://www.visa.com.mx/ |
+| Con contenido | 667 | https://www.visa.com.mx/acerca-de-visa.html |
+| Con contenido | 289 | https://www.visa.com.mx/acerca-de-visa/innovation-centers.html |
+| Con contenido | 393 | https://www.visa.com.mx/acerca-de-visa/innovation-centers/cemea.html |
+| Con contenido | 378 | https://www.visa.com.mx/acerca-de-visa/innovation-centers/dubai.html |
+| Con contenido | 400 | https://www.visa.com.mx/acerca-de-visa/innovation-centers/miami.html |
+| Con contenido | 297 | https://www.visa.com.mx/acerca-de-visa/innovation-centers/san-francisco.html |
+| Con contenido | 597 | https://www.visa.com.mx/acerca-de-visa/innovation-centers/singapur.html |
+| Con contenido | 859 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias.html |
+| Con contenido | 223 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/media-kits/cybersource.html |
+| Con contenido | 1161 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/-visa-adquirira-participacion-mayoritaria-en-prosa-para-acelerar.html |
+| Con contenido | 983 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/-visa-to-acquire-a-majority-interest-in-prosa-to-accelerate-digi.html |
+| Con contenido | 1016 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/30-anos-de-ia-y-seguimos-contando.html |
+| Con contenido | 848 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/acceso-prioritario-fifa-26-tarjetahabientes-visa.html |
+| Con contenido | 1475 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/aceleracion-digital.html |
+| Con contenido | 1260 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/acuerdo-visa-tink.html |
+| Con contenido | 1476 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/afirme-presenta-renovada-tarjeta-tigres-afirme-visa.html |
+| Con contenido | 1039 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/ai-builders-latinoamerica-mercados-mas-crecimiento-estudio-visa.html |
+| Con contenido | 1220 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/ai-transforma-negocios-en-empresas-de-america-latina.html |
+| Con contenido | 1062 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/alianza-afirme-visa.html |
+| Con contenido | 951 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/alianza-comercios-afirme-visa.html |
+| Con contenido | 948 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/alianza-visa-inter-miami.html |
+| Con contenido | 1080 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/alianza-visa-mercado-pago.html |
+| Con contenido | 924 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/alianza-visa-secretaria-turismo-fifa-26.html |
+| Con contenido | 1341 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/amikoo-alianza-estrategica.html |
+| Con contenido | 896 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/anuncio-fundacion-visa.html |
+| Con contenido | 1224 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/aumento-comercio-electronico-america-latina-caribe.html |
+| Con contenido | 286 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/ban-bajio-y-visa-anuncian-alianza-estrategica.html |
+| Con contenido | 842 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/banamex-tarjeta-credito-lineup.html |
+| Con contenido | 758 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/banbajio-lanza-bbclic-cobros-celular-pagos-sin-contacto.html |
+| Con contenido | 823 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/banorte-visa-tarjeta-debito.html |
+| Con contenido | 798 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/beneficio-visa-cashback.html |
+| Con contenido | 663 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/cb-international-bank-y-visa-trabajan-juntos-para-revolucionar-los-pagos-b2b-transfronterizos.html |
+| Con contenido | 1422 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/centro-innovacion-celebra-cinco-anos.html |
+| Con contenido | 538 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/compras-segmento-mascotas-aumentaron-30-en-america-latina-y-caribe-en-un-ano.html |
+| Con contenido | 1414 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/copa-mundial-fifa-2026-impacto-economico-visa.html |
+| Con contenido | 790 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/crece-gasto-turistas-extranjeros-visa-dia-muertos-automovilismo-mexico.html |
+| Con contenido | 986 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/crece-tu-mipyme-692-mil-negocios-digitalizados-fifa-2026.html |
+| Con contenido | 823 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/crece-tu-mipyme-pagos-digitales-un-millon-mipymes.html |
+| Con contenido | 1236 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/crecimiento-de-niveles-de-transacciones-de-ecommerce-en-america-latina-y-caribe.html |
+| Con contenido | 724 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/crecimiento-de-transacciones-internacionales-de-visa-en-america-latina-y-caribe.html |
+| Con contenido | 1253 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/crecimiento-visa-tap-to-phone-adopcion-latinoamerica.html |
+| Con contenido | 1011 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/cuatro-de-cada-diez-consumidores-visa-america-latina-caribe-son-usuarios-activos-comercio-digital.html |
+| Con contenido | 992 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/datos-visa-gasto-juegos-olimpicos-paris-2024-impulsando-economia-francesa.html |
+| Con contenido | 886 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/datos-visa-muestran-impulso-de-turismo-en-paris-post-juegos-olimpicos.html |
+| Con contenido | 132 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/declaracion-visa-propuesta-adquisicion-participacion-mayoritaria-prosa.html |
+| Con contenido | 1102 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/el-futuro-es-visa-payments-forum.html |
+| Con contenido | 949 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/el-premio-visa-player-of-the-match-dara-victoria-a-empresas-propiedad-de-mujeres-durante-copa-mundial-femenina-fifa.html |
+| Con contenido | 1524 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/empresaria-visa-mujeres-emprendedoras.html |
+| Con contenido | 1151 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/estudio-de-innovacion.html |
+| Con contenido | 1073 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/estudio-remesas-digitales-rapidas-menos-costosas.html |
+| Con contenido | 1535 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/estudio-visa-ia-compras-fin-ano-mexico.html |
+| Con contenido | 1035 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/experiencia-pagos-segura.html |
+| Con contenido | 770 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/fifa-extiende-sociedad-mundial-con-visa-incluyendo-la-copa-mundi.html |
+| Con contenido | 1170 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/fintechs-finalistas-mexico.html |
+| Con contenido | 582 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/fundacion-visa-ayuda-prosperar-mas-de-cuatro-millones-mypes.html |
+| Con contenido | 943 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/fundacion-visa-pandemia.html |
+| Con contenido | 893 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/garmin-pay-nueva-forma-de-pagar-con-tu-visa.html |
+| Con contenido | 1319 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/global-resilient-cities-network.html |
+| Con contenido | 1060 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/gm-sectec-y-visa-alianza-para-ofrecer-ciberseguridad-en-america-latina-y-caribe.html |
+| Con contenido | 607 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/hey-menores-solucion-digital.html |
+| Con contenido | 1045 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/hsbc-visa-presentan-tarjeta-credito-premier-nueva-generacion-mexico.html |
+| Con contenido | 1419 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/impacto-economico-copa-mundial-fifa-2026.html |
+| Con contenido | 1428 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/indice-capital-trabajo-visa-empresas-crecimiento-aumento-eficiencia.html |
+| Con contenido | 1556 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/indice-de-capital-de-trabajo-en-crecimiento-para-el-mid-market-en-america-latina.html |
+| Con contenido | 919 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/informe-ambiental-social-gobernanza-visa-destaca-avances-en-sus-compromisos.html |
+| Con contenido | 1136 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/informe-amenazas-visa-fraude-ia-ataques-terceros-2026.html |
+| Con contenido | 1514 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/informe-responsabilidad-corporativa.html |
+| Con contenido | 1223 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/innovaciones-con-inteligencia-artificial.html |
+| Con contenido | 1186 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/inteligencia-artificial.html |
+| Con contenido | 1056 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/inversion-conductor.html |
+| Con contenido | 800 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/isurus-anuncia-alianza-historica-con-visa.html |
+| Con contenido | 770 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/isurus-y-visa-renuevan-alianza.html |
+| Con contenido | 593 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/jovenes-constructores-de-la-comunidad-fundacion-visa.html |
+| Con contenido | 1301 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/la-igualdad-digital.html |
+| Con contenido | 884 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/la-transformacion-digital.html |
+| Con contenido | 972 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/lanzamiento-visa-b2b-connect.html |
+| Con contenido | 1911 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/liderazgo-responsabilidad-corporativa.html |
+| Con contenido | 1771 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/los-pagos-se-volveran-globales-en-2024.html |
+| Con contenido | 980 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/marca-sensorial.html |
+| Con contenido | 706 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/mejora-gasto-visitantes-extranjeros-mexico-vacaciones-verano-2025.html |
+| Con contenido | 1113 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/mendel-viajes-transformacion-viajes-corporativos-america-latina.html |
+| Con contenido | 765 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/mercado-pago-visa-boletos-copa-mundial-fifa-2026-mexico.html |
+| Con contenido | 718 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/mil-millones-de-transacciones-pago-sin-contacto-marcan-cambio-en-transporte-publico-alrededor-del-mundo.html |
+| Con contenido | 1255 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/mujeres-propietarias-pymes.html |
+| Con contenido | 657 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/no-toleramos-actividades-ilegales-en-nuestra-red.html |
+| Con contenido | 746 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/nombramiento-vanesa-meyer.html |
+| Con contenido | 933 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/novopaymentprepaid.html |
+| Con contenido | 1109 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/nueva-tarjeta-debito-kubo-financiero-visa-en-mexico.html |
+| Con contenido | 580 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/nuevas-formas-de-pago-en-metrobus.html |
+| Con contenido | 997 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/nuevo-estudio-visa-confianza-comercio-agentico-mexico.html |
+| Con contenido | 738 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/opentable-visa-lanzan-visa-dining-collection-mexico.html |
+| Con contenido | 1218 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/pagos-contactless-metro-metrobus-cdmx-fifa-2026.html |
+| Con contenido | 1227 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/pagos-emerge-americas.html |
+| Con contenido | 1560 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/pagos-en-linea-simples-rapidos-seguros-visa.html |
+| Con contenido | 1013 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/pagos-interoperables-con-codigo-qr.html |
+| Con contenido | 1059 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/pagos-sin-contacto-en-transporte-publico.html |
+| Con contenido | 308 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/pagos-sin-contacto-metro-cdmx.html |
+| Con contenido | 1121 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/pagos-whatsapp.html |
+| Con contenido | 1048 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/pasala-paga-facil-con-visa.html |
+| Con contenido | 1407 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/plaid.html |
+| Con contenido | 1009 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/prevencion-fraude-en-pagos.html |
+| Con contenido | 1132 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/rappi-banorte-debuta-con-tarjeta-visa.html |
+| Con contenido | 628 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/rappi-prime-gratis-con-visa.html |
+| Con contenido | 1116 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/rappi.html |
+| Con contenido | 1923 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/recuperacion-economica-pymes.html |
+| Con contenido | 688 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/resende-lotze-vicepresidente-mercadeo.html |
+| Con contenido | 1618 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/salto-innovacion-america-latina-caribe.html |
+| Con contenido | 769 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/santander-visa-pagos-con-inteligencia-artificial-latinoamerica.html |
+| Con contenido | 997 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/secretaria-economia-visa-crece-tu-mipyme-pagos-digitales.html |
+| Con contenido | 1006 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/sectur-destaca-gasto-turistico-transfronterizo-mexico-diciembre-2025.html |
+| Con contenido | 869 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/sectur-visa-pagos-digitales-guias-turismo-mexico.html |
+| Con contenido | 576 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/sectur-visa-promueven-marca-mexico-aeropuertos.html |
+| Con contenido | 1077 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/seguridad-transacciones-en-linea.html |
+| Con contenido | 847 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/semana-nacional-de-la-educacion-financiera.html |
+| Con contenido | 1508 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/solucion-de-lealtad-de-visa.html |
+| Con contenido | 1306 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/solucion-visa-mayor-seguridad-whatsapp.html |
+| Con contenido | 1054 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/spin-oxxo-visa-renuevan-alianza-pagos-digitales.html |
+| Con contenido | 1134 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/tap-to-confirm-y-tap-to-activate-verificacion-identidad-digital.html |
+| Con contenido | 715 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/tarjeta-de-credito-costco-citibanamex.html |
+| Con contenido | 1085 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/tarjeta-earthwise-high-content.html |
+| Con contenido | 778 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/tarjetas-chip.html |
+| Con contenido | 1312 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/team-visa.html |
+| Con contenido | 1146 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/tecnologia-de-pago-copa-mundial.html |
+| Con contenido | 1029 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/tecnologias-de-pago-recuperacion-economica-mexico.html |
+| Con contenido | 1401 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/tendencias-consumo-transacciones-en-linea.html |
+| Con contenido | 681 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/transacciones-visa-aumentan-10-porciento-en-diciembre-2024-america-latina.html |
+| Con contenido | 919 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/transporte-publico-despega-america-latina-caribe-con-pagos-sin-contactos.html |
+| Con contenido | 778 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/turismo-mexico-gasto-carrera.html |
+| Con contenido | 1184 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-abre-nuevas-oportunidades-para-economia-de-los-creadores.html |
+| Con contenido | 1157 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-adquirira-biocatch-prevencion-fraude-digital.html |
+| Con contenido | 1089 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-adquirira-yellowpepper.html |
+| Con contenido | 2866 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-agentic-ready-comercio-inteligencia-artificial-lac.html |
+| Con contenido | 904 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-alcanza-penetracion-50-porciento-transacciones-sin-contacto.html |
+| Con contenido | 1019 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-amplia-agentic-ready-comercio-agentico-america-latina-caribe.html |
+| Con contenido | 860 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-anuncia-atletas-team-visa-copa-mundial-femenina-fifa.html |
+| Con contenido | 912 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-apoya-pymes-financiamiento.html |
+| Con contenido | 1439 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-apoyo-micro-pequenas-empresas.html |
+| Con contenido | 1323 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-apoyo-pymes-credito-educacion-financiera.html |
+| Con contenido | 1087 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-apple-pay.html |
+| Con contenido | 628 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-arte-global-talento-mexicano-fifa-2026.html |
+| Con contenido | 709 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-asesoria-global-stablecoins.html |
+| Con contenido | 910 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-ayuda-a-prevenir-fraudes-en-tiempo-real-con-inteligencia-artificial.html |
+| Con contenido | 1182 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-ayuda-pequenas-empresas.html |
+| Con contenido | 993 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-b2b-connect-entra-en-operacion-con-cibanco-mexico.html |
+| Con contenido | 621 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-bancoppel-tarjetas-fifa-2026-mexico.html |
+| Con contenido | 583 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-banorte-tarjetas-edicion-especial-copa-mundial-fifa-2026.html |
+| Con contenido | 1125 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-belvo-alianza-para-apoyar-finanzas-abiertas.html |
+| Con contenido | 1026 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-clip-aceptacion-pagos-digitales.html |
+| Con contenido | 1362 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-colabora-banca-abierta-instituciones-financieras.html |
+| Con contenido | 670 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-completa-adquisicion-de-pismo.html |
+| Con contenido | 1189 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-condusef-abm-promueven-educacion-financiera-con-futbol-financiero.html |
+| Con contenido | 1087 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-crecimiento-comercio-digital-caribe.html |
+| Con contenido | 490 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-crecimiento-transacciones-semana-santa-2025-america-latina-caribe.html |
+| Con contenido | 842 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-datos-consumidores-copa-mundial-fifa-2026-mexico.html |
+| Con contenido | 1143 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-datos-crecimiento-gasto-black-friday-cyber-monday-2025-america-latina-caribe.html |
+| Con contenido | 1119 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-define-nueva-era-movimiento-de-dinero-entre-fronteras.html |
+| Con contenido | 1077 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-destaca-avances-para-empoderar-empleados-comunidades-y-el-planeta.html |
+| Con contenido | 1166 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-destinations-viajes-por-experiencias.html |
+| Con contenido | 962 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-detecta-estafas-fraude-consumidor-america-latina.html |
+| Con contenido | 1172 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-emite-10-mil-millones-de-tokens.html |
+| Con contenido | 1051 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-estudio-ia-seguridad-compras-fiestas-mexico-2025.html |
+| Con contenido | 1683 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-everywhere-initiative-ganador-2020.html |
+| Con contenido | 1117 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-everywhere-initiative-ganador.html |
+| Con contenido | 921 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-expande-finanzas-practicas-negocios.html |
+| Con contenido | 1002 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-goldman-sachs-asociacion.html |
+| Con contenido | 1078 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-impulsa-empoderamiento-de-mujeres-para-la-copa-mundial-femenina-de-la-fifa.html |
+| Con contenido | 1167 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-impulsa-la-igualdad-genero-en-deporte.html |
+| Con contenido | 734 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-impulsa-la-practica-de-servicios-de-asesoria-en-IA.html |
+| Con contenido | 987 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-impulsa-mipymes-mexicanas-impacto-social.html |
+| Con contenido | 952 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-incorpora-nuevos-productos-impulsados-por-inteligencia-artificial.html |
+| Con contenido | 916 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-indice-capital-trabajo-empresas-latinoamericanas-adoptan-soluciones-digitales-2025.html |
+| Con contenido | 690 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-intelligent-commerce-connect-compras-ia-empresas.html |
+| Con contenido | 1743 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-intensifica-esfuerzo-cripto.html |
+| Con contenido | 1029 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-la-primera-red-de-pagos-en-liquidar-transacciones-en-usd-coin.html |
+| Con contenido | 818 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-lanza-nodo-validador-blockchain-tempo.html |
+| Con contenido | 952 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-lanza-nuevo-videojuego-educativo-de-futbol-financiero.html |
+| Con contenido | 697 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-lanza-solucion-disruptiva-en-america-latina-y-el-caribe.html |
+| Con contenido | 1354 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-lanza-tarjeta-con-mayor-cashback.html |
+| Con contenido | 965 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-lanza-un-centro-de-investigacion.html |
+| Con contenido | 319 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-live-at-le-louvre.html |
+| Con contenido | 908 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-lleva-experiencias-innovadoras-de-pago-a-la-copa-mundial-fifa-qatar-2022.html |
+| Con contenido | 768 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-marca-su-progreso-hacia-objetivos-ambientales.html |
+| Con contenido | 1256 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-medico-online.html |
+| Con contenido | 754 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-nombra-a-leonardo-j-collado.html |
+| Con contenido | 582 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-nombra-nuno-lopes-alves-presidente-regional-lac.html |
+| Con contenido | 1167 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-novopayment-latin-america.html |
+| Con contenido | 1343 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-pagos-ia-comercio-agentico.html |
+| Con contenido | 1409 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-pagos-privacidad-red-canton.html |
+| Con contenido | 964 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-presenta-centro-de-investigacion.html |
+| Con contenido | 574 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-presenta-visa-everywhere-initiative-2024.html |
+| Con contenido | 1010 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-protege-1400-transacciones-comercio-electronico-con-solucion-cybersource.html |
+| Con contenido | 637 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-reafirma-compromiso-copa-mundial-fifa-catar.html |
+| Con contenido | 1250 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-refuerza-compromiso-de-sustentabilidad.html |
+| Con contenido | 1642 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-reinventa-la-tarjeta-revelando-nuevos-productos-para-la-era-digital.html |
+| Con contenido | 821 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-remesas-digitales-mexico.html |
+| Con contenido | 1241 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-renueva-sus-soluciones-gubernamentales.html |
+| Con contenido | 365 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-romina-seltzer-servicios-de-valor-agregado-america-latina-caribe.html |
+| Con contenido | 1063 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-samsung-pay.html |
+| Con contenido | 570 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-scotiabank-presentan-comunidad-soy-yo.html |
+| Con contenido | 950 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-se-alia-a-cacao.html |
+| Con contenido | 1098 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-swift-mejoran-transparencia-velocidad-seguridad-en-movimiento-global-de-dinero.html |
+| Con contenido | 598 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-tap-to-pay-iphone-mexico.html |
+| Con contenido | 1242 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-token-service.html |
+| Con contenido | 1163 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-trae-el-loco-x-volver-world-tour-2027-de-malumaa-a-america-latina-y-el-caribe-como-patrocinador-principal-y-socio-oficial-de-pagos.html |
+| Con contenido | 844 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-usaid-impulsan-ecosistemas-digitales-y-digitalizacion-pagos-gubernamentales.html |
+| Con contenido | 738 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-y-bancoppel-lanzan-tarjetas-conmemorativas-de-los-juegos-olimpicos-paris-2024.html |
+| Con contenido | 1152 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-y-crypto-com-combinan-futbol-arte-nft-antes-de-la-copa-mundial-fifa-catar-2022.html |
+| Con contenido | 1434 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-y-equipos-de-formula-uno-red-bull-anuncian-acuerdo-global.html |
+| Con contenido | 985 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-y-expel-se-unen-para-ayudar-a-clientes-en-gestion-de-ciberseguridad.html |
+| Con contenido | 868 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-y-la-gsma-mobile-development-foundation.html |
+| Con contenido | 789 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/visa-y-thunes-amplian-alcance-de-visa-direct-a-billeteras-virtuales.html |
+| Con contenido | 919 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/yellow-pepper.html |
+| Con contenido | 2396 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/press-releases-listing.html |
+| Con contenido | 363 | https://www.visa.com.mx/acerca-de-visa/sponsorships-promotions.html |
+| Con contenido | 740 | https://www.visa.com.mx/acerca-de-visa/visa-foundation.html |
+| Con contenido | 305 | https://www.visa.com.mx/acerca-de-visa/visanet.html |
+| Con contenido | 587 | https://www.visa.com.mx/acerca-de-visa/vulnerability-disclosure.html |
+| Con contenido | 1628 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog.html |
+| Con contenido | 626 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/6-caracteristicas-de-la-generacion-z-importantes-para-los-comercios.html |
+| Con contenido | 478 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/adoptar-la-transformacion-digital.html |
+| Con contenido | 853 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/america-latina-suelo-fertil-tecnologias-transformadoras.html |
+| Con contenido | 686 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/apoyando-a-las-mujeres-atletas-y-emprendedores-con-visa-player-of-the-match.html |
+| Con contenido | 712 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/aprovechando-la-oportunidad-de-los-pagos-digitales-para-las-PYMEs.html |
+| Con contenido | 489 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/avanzan-transacciones-b2b.html |
+| Con contenido | 715 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/beneficios-de-los-pagos-de-circuito-abierto-para-el-transporte-p.html |
+| Con contenido | 555 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/caras-cambiantes-riqueza-consumidores-alto-nivel.html |
+| Con contenido | 1279 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/cinco-tendencias-impulsaran-exito-pequenas-empresas-2023.html |
+| Con contenido | 1320 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/cinco-tendencias-que-debemos-tener-en-cuenta-2023.html |
+| Con contenido | 312 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/como-ganar-era-comercio-inteligencia-artificial.html |
+| Con contenido | 966 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/como-la-generacion-z-esta-moldeando-el-futuro-de-la-banca-y-el-comercio.html |
+| Con contenido | 518 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/como-llegar-a-los-jovenes-usuarios-de-fintech.html |
+| Con contenido | 496 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/conquistando-a-los-gen-zers-en-america-latina.html |
+| Con contenido | 403 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/consejos-micro-nano-comercios-hacer-crecer-negocios.html |
+| Con contenido | 617 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/crecimiento-mujeres-emprendedoras-america-latina.html |
+| Con contenido | 780 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/el-comportamiento-consumidor-y-la-digitalizacion-pagos-america-latina-y-el-caribe.html |
+| Con contenido | 1316 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/el-futuro-prometedor-pagos-digitales-america-latina-el-caribe.html |
+| Con contenido | 404 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/el-poder-del-dinero-digital-micro-pequenos-comercios.html |
+| Con contenido | 1146 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/esfuerzos-cripto-america-latina-caribe.html |
+| Con contenido | 670 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/finanzas-integradas-en-la-agricultura.html |
+| Con contenido | 574 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/fomentar-la-inclusion-de-las-mujeres-en-el-deporte.html |
+| Con contenido | 301 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/ganar-era-banca-digital.html |
+| Con contenido | 1046 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/generacion-z-liderando-camino-hacia-futuro-del-comercio.html |
+| Con contenido | 631 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/hacia-un-panorama-digital-seguro.html |
+| Con contenido | 689 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/ia-responsable-prevencion-fraude-america-latina.html |
+| Con contenido | 1205 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/impulsando-la-interoperabilidad-de-las-CBDC-para-todos.html |
+| Con contenido | 906 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/incentivar-innovacion-empresas-actuales.html |
+| Con contenido | 1722 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/informe-amenazas-comercio-agentico-visa.html |
+| Con contenido | 724 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/innovacion-medios-pago-america-latina-caribe.html |
+| Con contenido | 897 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/la-transformacion-de-los-pagos-y-la-banca-avanza-a-toda-velocidad-en-america-latina-y-el-caribe.html |
+| Con contenido | 980 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/la-ventaja-competitiva-de-bancos-que-adoptan-modelo-unilateral-pagos-cross-border.html |
+| Con contenido | 1051 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/las-5-principales-tendencias-guiaran-empresas-2023.html |
+| Con contenido | 489 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/las-billeteras-digitales-ganando-popularidad-america-latina-y-el-caribe.html |
+| Con contenido | 764 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/las-fintechs-de-america-latina-no-hay-modelo-unico.html |
+| Con contenido | 818 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/los-pagos-digitales-estallaron--en-america-latina-y-el-caribe.html |
+| Con contenido | 822 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/los-pagos-digitales-estallaron-en-america-latina-y-el-caribe.html |
+| Con contenido | 365 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/los-viajes-seguiran-recuperandose-en-2024.html |
+| Con contenido | 259 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/mercado-lujo-evolucion-constante.html |
+| Con contenido | 726 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/metaverso-transformacion-de-instituciones-financieras.html |
+| Con contenido | 557 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/navegando-la-eleccion-del-consumidor.html |
+| Con contenido | 439 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/pagos-digitales-b2b-ofrecen-crecimiento-para-la-region.html |
+| Con contenido | 803 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/para-la-generacion-z-la-velocidad-es-la-principal-prioridad.html |
+| Con contenido | 394 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/preferencias-nueva-ola-pymes-emergentes.html |
+| Con contenido | 452 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/prepara-tu-equipaje-que-han-vuelto-los-viajes.html |
+| Con contenido | 704 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/pymes-del-futuro-necesidades-creadores.html |
+| Con contenido | 550 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/reinventa-estrategia-marketing-generacion-z.html |
+| Con contenido | 896 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/remesas-digitales-reescribiendo-la-historia-de-nuestros-paises.html |
+| Con contenido | 240 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/seguridad-fraude-consumidores-america-latina.html |
+| Con contenido | 533 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/seguridad-y-eficiencia-en-los-pagos-y-cobros-de-los-gobiernos-de-america-latina.html |
+| Con contenido | 1278 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/seis-aspectos-pagos-reinventando-la-venta-minorista.html |
+| Con contenido | 491 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/soluciones-comerciales-potencian-crecimiento-pymes.html |
+| Con contenido | 721 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/transformando-banca-experiencias-digitales.html |
+| Con contenido | 478 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/viajes-exterior-democratizacion-ya-no-para-pocos.html |
+| Con contenido | 857 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/visa-direct-movimiento-global-dinero.html |
+| Con contenido | 729 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/visa-direct-revolucionando-el-movimiento-de-dinero-en-peru.html |
+| Con contenido | 1039 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/blog/web-3-0-mas-alla-del-hype.html |
+| Con contenido | 1363 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/info-for-suppliers/visa-anti-bribery-policy.html |
+| Con contenido | 263 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/landscape.html |
+| Con contenido | 213 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/landscape/criptomonedas.html |
+| Con contenido | 230 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/landscape/ecommerce.html |
+| Con contenido | 226 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/landscape/insights-del-consumidor.html |
+| Con contenido | 152 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/landscape/pagos-seguros.html |
+| Con contenido | 268 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/landscape/tendencias-en-el-comercio-y-los-pagos.html |
+| Con contenido | 146 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/landscape/tendencias-globales.html |
+| Con contenido | 982 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/numerics-initiative.html |
+| Con contenido | 235 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/pequenas-empresas.html |
+| Con contenido | 150 | https://www.visa.com.mx/asociandose-con-nosotros/informacion-para-socios/soluciones-comerciales.html |
+| Con contenido | 344 | https://www.visa.com.mx/asociandose-con-nosotros/tecnologia-de-pago/mpos.html |
+| Con contenido | 699 | https://www.visa.com.mx/asociandose-con-nosotros/tecnologia-de-pago/visa-b2b-connect.html |
+| Con contenido | 358 | https://www.visa.com.mx/asociandose-con-nosotros/tecnologia-de-pago/visa-ready.html |
+| Con contenido | 661 | https://www.visa.com.mx/asociandose-con-nosotros/tecnologia-de-pago/visa-sensory-branding-for-tech-partners.html |
+| Con contenido | 843 | https://www.visa.com.mx/asociandose-con-nosotros/tecnologia-de-pago/visa-token-service.html |
+| Con contenido | 855 | https://www.visa.com.mx/asociandose-con-nosotros/visa-analytics-platform.html |
+| Con contenido | 241 | https://www.visa.com.mx/asociandose-con-nosotros/visa-analytics-platform/visa-analytics-platform-customer-stories.html |
+| Con contenido | 3169 | https://www.visa.com.mx/asociandose-con-nosotros/vpflac.html |
+| Con contenido | 274 | https://www.visa.com.mx/audiences/fintech.html |
+| Con contenido | 1886 | https://www.visa.com.mx/contactar-a-visa.html |
+| Con contenido | 1237 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/beneficios.html |
+| Con contenido | 177 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades.html |
+| Con contenido | 349 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/compras-institucionales.html |
+| Con contenido | 373 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/control-y-cumplimiento.html |
+| Con contenido | 526 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/herramienta-de-reserva.html |
+| Con contenido | 330 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/procure-to-pay.html |
+| Con contenido | 355 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/procesamiento-directo.html |
+| Con contenido | 568 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/soluciones-a-medida.html |
+| Con contenido | 513 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/soluciones-prevencion-fraude-en-linea.html |
+| Con contenido | 139 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/soluciones/visa-performsource.html |
+| Con contenido | 196 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales.html |
+| Con contenido | 378 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-agro-debito.html |
+| Con contenido | 311 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-agro.html |
+| Con contenido | 340 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-cargo-debito.html |
+| Con contenido | 340 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-cargo.html |
+| Con contenido | 400 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-compras-debito.html |
+| Con contenido | 404 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-compras.html |
+| Con contenido | 552 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-corporativa-debito.html |
+| Con contenido | 549 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-corporativa.html |
+| Con contenido | 400 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-cta-aereo.html |
+| Con contenido | 230 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-cta-hotel.html |
+| Con contenido | 515 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-debito-distribucion.html |
+| Con contenido | 246 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-desembolsos-gobierno.html |
+| Con contenido | 515 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-distribucion.html |
+| Con contenido | 3989 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-infinite-corporativa.html |
+| Con contenido | 2495 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-platinum-corporativa.html |
+| Con contenido | 1447 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-plus-corporativa.html |
+| Con contenido | 311 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-prepago-agro.html |
+| Con contenido | 387 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-prepago-corporativa.html |
+| Con contenido | 2813 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/tarjetas-corporativas-gubernamentales/visa-signature-corporativa.html |
+| Con contenido | 738 | https://www.visa.com.mx/dirija-su-negocio/pequenas-empresas/tecnologias-de-pago/checkout.html |
+| Con contenido | 547 | https://www.visa.com.mx/dirija-su-negocio/pequenas-empresas/tecnologias-de-pago/merchant-checkout-faq.html |
+| Con contenido | 757 | https://www.visa.com.mx/dirija-su-negocio/pequenas-empresas/tecnologias-de-pago/visa-secure.html |
+| Con contenido | 532 | https://www.visa.com.mx/dirija-su-negocio/pequenas-empresas/tecnologias-de-pago/visa-sensory-branding-for-merchants.html |
+| Con contenido | 474 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas.html |
+| Con contenido | 1275 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/acepta-visa.html |
+| Con contenido | 214 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/acepta-visa/partners-visa.html |
+| Con contenido | 188 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital.html |
+| Con contenido | 456 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/5-cosas-que-no-debes-hacer-en-redes-sociales.html |
+| Con contenido | 434 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/5-tips-para-llevar-un-presupuesto.html |
+| Con contenido | 345 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/al-momento-de-cotizar.html |
+| Con contenido | 402 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/aprovecha-whatsapp-para-tu-negocio.html |
+| Con contenido | 357 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/como-vender-productos-servicios-online.html |
+| Con contenido | 343 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/construye-tu-marca-redes-sociales.html |
+| Con contenido | 437 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/facebook-instagram-mas-clientes.html |
+| Con contenido | 503 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/google-adwords-pequenos-negocios.html |
+| Con contenido | 400 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/haz-que-los-procesos-funcionen.html |
+| Con contenido | 449 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/plan-marketing-5-pasos.html |
+| Con contenido | 347 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/que-es-eso-llamado-hashtag.html |
+| Con contenido | 391 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/servicio-domicilio-valor-agregado.html |
+| Con contenido | 407 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/educacion-digital/un-plan-de-compras.html |
+| Con contenido | 383 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos.html |
+| Con contenido | 203 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/liderazgo.html |
+| Con contenido | 450 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/liderazgo/buen-lider.html |
+| Con contenido | 459 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/liderazgo/buena-convivencia-laboral.html |
+| Con contenido | 479 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/liderazgo/comunicacion-eficaz-en-el-trabajo.html |
+| Con contenido | 763 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/liderazgo/emprendedor-nace-hace.html |
+| Con contenido | 503 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/liderazgo/la-importancia-del-liderazgo-empresarial.html |
+| Con contenido | 740 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/liderazgo/venderse-a-si-mismo.html |
+| Con contenido | 110 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/marketing.html |
+| Con contenido | 421 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/marketing/conductas-del-consumidor.html |
+| Con contenido | 429 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/marketing/la-importancia-de-la-identidad-corporativa.html |
+| Con contenido | 210 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/planificacion.html |
+| Con contenido | 551 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/planificacion/desarrollo-sustentable-sostenible.html |
+| Con contenido | 364 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/planificacion/modelos-de-mercado.html |
+| Con contenido | 361 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/planificacion/planificacion-en-la-empresa.html |
+| Con contenido | 366 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/planificacion/realizar-un-buen-foda-para-la-empresa.html |
+| Con contenido | 467 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/planificacion/ser-empresario.html |
+| Con contenido | 392 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/planificacion/uso-de-tiempo.html |
+| Con contenido | 159 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/productividad.html |
+| Con contenido | 640 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/productividad/definir-las-metas-de-la-empresa.html |
+| Con contenido | 490 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/productividad/funcion-interes.html |
+| Con contenido | 511 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/productividad/movilidad-empresarial.html |
+| Con contenido | 364 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/productividad/que-es-ser-innovador.html |
+| Con contenido | 167 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/tecnologia.html |
+| Con contenido | 575 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/tecnologia/7-areas-de-tecnologia-en-las-que-puedes-invertir.html |
+| Con contenido | 317 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/tecnologia/que-es-ecommerce-o-comercio-electronico.html |
+| Con contenido | 550 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/notas-y-recursos/tecnologia/seo-ecommerce.html |
+| Con contenido | 207 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/soluciones-visa.html |
+| Con contenido | 232 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/soluciones-visa/acepta-visa.html |
+| Con contenido | 150 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/soluciones-visa/pagos-empresariales.html |
+| Con contenido | 363 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/soluciones-visa/visa-spend-clarity.html |
+| Con contenido | 3920 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/tarjetas.html |
+| Con contenido | 999 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/vende-por-internet.html |
+| Con contenido | 190 | https://www.visa.com.mx/fiwcqualifier.html |
+| Con contenido | 363 | https://www.visa.com.mx/global/for-fans-everywhere.html |
+| Con contenido | 812 | https://www.visa.com.mx/la-diferencia-visa/dee-hock.html |
+| Con contenido | 144 | https://www.visa.com.mx/la-diferencia-visa/impacto-global.html |
+| Con contenido | 753 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/alianza-asociacion-libra.html |
+| Con contenido | 272 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/como-brasil-utiliza-pagos-electronicos.html |
+| Con contenido | 616 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/como-pro-mujer-capacitara-50000-mujeres-emprendedoras-en-america-latina.html |
+| Con contenido | 1085 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/compromiso-visa.html |
+| Con contenido | 631 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/diversidad-en-el-lugar-de-trabajo.html |
+| Con contenido | 705 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/finanzas-pareja-san-valentin.html |
+| Con contenido | 415 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/fundacion-visa.html |
+| Con contenido | 1320 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/inclusive-fintech.html |
+| Con contenido | 579 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/la-banca-y-las-fintech.html |
+| Con contenido | 1678 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/la-importancia-de-las-remesas.html |
+| Con contenido | 506 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/tendencias-viajes.html |
+| Con contenido | 198 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/un-mensaje-de-visa.html |
+| Con contenido | 574 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/una-apuesta-ganadora.html |
+| Con contenido | 897 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/visa-compromete-emisiones-netas-cero.html |
+| Con contenido | 273 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/visa-en-todas-partes.html |
+| Con contenido | 602 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/visanet-poder-conectar-mundo.html |
+| Con contenido | 1542 | https://www.visa.com.mx/la-diferencia-visa/impacto-global/vivir-sin-efectivo-india.html |
+| Con contenido | 1252 | https://www.visa.com.mx/la-diferencia-visa/visa-everywhere-challenge.html |
+| Con contenido | 14311 | https://www.visa.com.mx/legal/checkout/condiciones.html |
+| Con contenido | 4977 | https://www.visa.com.mx/legal/global-privacy-notice.html |
+| Con contenido | 105 | https://www.visa.com.mx/legal/global-privacy-notice/aviso-jurisdiccional-argentina.html |
+| Con contenido | 3382 | https://www.visa.com.mx/legal/global-privacy-notice/candidate-privacy-notice.html |
+| Con contenido | 1751 | https://www.visa.com.mx/legal/global-privacy-notice/cookie-notice.html |
+| Con contenido | 455 | https://www.visa.com.mx/legal/optar-excluirse-privacidad.html |
+| Con contenido | 377 | https://www.visa.com.mx/legal/privacidad.html |
+| Con contenido | 693 | https://www.visa.com.mx/mtt.html |
+| Con contenido | 481 | https://www.visa.com.mx/our-purpose/la-red-de-visa.html |
+| Con contenido | 439 | https://www.visa.com.mx/our-purpose/people-and-possibilities.html |
+| Con contenido | 354 | https://www.visa.com.mx/our-purpose/preserving-our-planet.html |
+| Con contenido | 725 | https://www.visa.com.mx/our-purpose/supporting-communities.html |
+| Con contenido | 153 | https://www.visa.com.mx/our-purpose/visa-stories/nancy-gomez.html |
+| Con contenido | 736 | https://www.visa.com.mx/our-purpose/visa-stories/native-nosi.html |
+| Con contenido | 643 | https://www.visa.com.mx/products/click-to-pay/issuers.html |
+| Con contenido | 738 | https://www.visa.com.mx/products/click-to-pay/merchants.html |
+| Con contenido | 492 | https://www.visa.com.mx/products/cobranded-cards.html |
+| Con contenido | 450 | https://www.visa.com.mx/products/visa-cloud-connect.html |
+| Con contenido | 773 | https://www.visa.com.mx/products/visa-commercial-pay.html |
+| Con contenido | 488 | https://www.visa.com.mx/products/visa-direct.html |
+| Con contenido | 642 | https://www.visa.com.mx/products/visa-direct/capabilities.html |
+| Con contenido | 636 | https://www.visa.com.mx/products/visa-direct/find-a-partner.html |
+| Con contenido | 1016 | https://www.visa.com.mx/products/visa-direct/network.html |
+| Con contenido | 1602 | https://www.visa.com.mx/products/visa-direct/nuvei.html |
+| Con contenido | 970 | https://www.visa.com.mx/products/visa-direct/ocbc.html |
+| Con contenido | 1239 | https://www.visa.com.mx/products/visa-direct/partners.html |
+| Con contenido | 1153 | https://www.visa.com.mx/products/visa-direct/paysend.html |
+| Con contenido | 520 | https://www.visa.com.mx/products/visa-direct/risk-and-compliance.html |
+| Con contenido | 515 | https://www.visa.com.mx/products/visa-direct/use-cases.html |
+| Con contenido | 799 | https://www.visa.com.mx/products/visa-direct/use-cases/disbursements.html |
+| Con contenido | 563 | https://www.visa.com.mx/products/visa-direct/use-cases/global-money-movement.html |
+| Con contenido | 461 | https://www.visa.com.mx/products/visa-protect-a2a-payments.html |
+| Con contenido | 820 | https://www.visa.com.mx/products/visa-secure.html |
+| Con contenido | 145 | https://www.visa.com.mx/products/visanet-plus-ai.html |
+| Con contenido | 326 | https://www.visa.com.mx/resilient-cities.html |
+| Con contenido | 373 | https://www.visa.com.mx/services/advisory-services.html |
+| Con contenido | 306 | https://www.visa.com.mx/services/marketing-services.html |
+| Con contenido | 808 | https://www.visa.com.mx/services/visa-consulting-analytics.html |
+| Con contenido | 453 | https://www.visa.com.mx/services/visa-consulting-analytics/insights.html |
+| Con contenido | 319 | https://www.visa.com.mx/services/visa-performances-management-services.html |
+| Con contenido | 4913 | https://www.visa.com.mx/sitemap.html |
+| Con contenido | 4913 | https://www.visa.com.mx/sitemap_msm_moved.html |
+| Con contenido | 786 | https://www.visa.com.mx/soluciones/agriculture.html |
+| Con contenido | 420 | https://www.visa.com.mx/soluciones/commercial-solutions/knowledge-hub/banco-agrario.html |
+| Con contenido | 398 | https://www.visa.com.mx/soluciones/commercial-solutions/knowledge-hub/banco-do-nordeste.html |
+| Con contenido | 445 | https://www.visa.com.mx/soluciones/commercial-solutions/knowledge-hub/bbva.html |
+| Con contenido | 584 | https://www.visa.com.mx/soluciones/crypto.html |
+| Con contenido | 365 | https://www.visa.com.mx/soluciones/datasheets/acceptance-devices-tap-to-iphone.html |
+| Con contenido | 1704 | https://www.visa.com.mx/soluciones/government-solutions.html |
+| Con contenido | 111 | https://www.visa.com.mx/soluciones/government-solutions/thought-leadership.html |
+| Con contenido | 458 | https://www.visa.com.mx/soluciones/visa-protect.html |
+| Con contenido | 487 | https://www.visa.com.mx/soluciones/visa-protect/issuers.html |
+| Con contenido | 374 | https://www.visa.com.mx/soluciones/visa-protect/merchants.html |
+| Con contenido | 616 | https://www.visa.com.mx/soporte/pequenas-empresas/seguridad-de-datos.html |
+| Con contenido | 405 | https://www.visa.com.mx/soporte/pequenas-empresas/tarifas-procesamiento.html |
+| Con contenido | 220 | https://www.visa.com.mx/sponsorships-promotions/fifa-partnership.html |
+| Con contenido | 194 | https://www.visa.com.mx/supporting-info/disbursements-australia.html |
+| Con contenido | 235 | https://www.visa.com.mx/supporting-info/disbursements-charlotte.html |
+| Con contenido | 179 | https://www.visa.com.mx/supporting-info/disbursements-guatemala.html |
+| Con contenido | 217 | https://www.visa.com.mx/supporting-info/disbursements-lake-tahoe.html |
+| Con contenido | 253 | https://www.visa.com.mx/supporting-info/disbursements-singapore.html |
+| Con contenido | 181 | https://www.visa.com.mx/supporting-info/disbursements-spain.html |
+| Con contenido | 153 | https://www.visa.com.mx/supporting-info/disbursements-ukraine.html |
+| Con contenido | 113 | https://www.visa.com.mx/supporting-info/e-readiness-latin1.html |
+| Con contenido | 222 | https://www.visa.com.mx/supporting-info/ecommerce-garantia-extendida.html |
+| Con contenido | 224 | https://www.visa.com.mx/supporting-info/ecommerce-proteccion-de-compras.html |
+| Con contenido | 280 | https://www.visa.com.mx/supporting-info/ecommerce-proteccion-de-precios.html |
+| Con contenido | 106 | https://www.visa.com.mx/supporting-info/ecommerce-seguridad-autenticacion-dinamica.html |
+| Con contenido | 92 | https://www.visa.com.mx/supporting-info/ecommerce-seguridad-monitoreo-tiempo-real.html |
+| Con contenido | 220 | https://www.visa.com.mx/supporting-info/garantia-extendida.html |
+| Con contenido | 93 | https://www.visa.com.mx/supporting-info/infografias-y-videos.html |
+| Con contenido | 453 | https://www.visa.com.mx/supporting-info/merchant-qualifications.html |
+| Con contenido | 81 | https://www.visa.com.mx/supporting-info/omc-san-francisco.html |
+| Con contenido | 165 | https://www.visa.com.mx/supporting-info/privalia.html |
+| Con contenido | 222 | https://www.visa.com.mx/supporting-info/proteccion-de-compras.html |
+| Con contenido | 278 | https://www.visa.com.mx/supporting-info/proteccion-de-precios.html |
+| Con contenido | 278 | https://www.visa.com.mx/supporting-info/support/call-visa.html |
+| Con contenido | 84 | https://www.visa.com.mx/supporting-info/tips-compras-sitios-comparacion-precios.html |
+| Con contenido | 97 | https://www.visa.com.mx/supporting-info/tips-compras-sitios-comprar-articulos-uso-sitios-subasta.html |
+| Con contenido | 81 | https://www.visa.com.mx/supporting-info/tips-compras-ventas-temporada.html |
+| Con contenido | 637 | https://www.visa.com.mx/topics/gaming/kru-lessons-by-visa.html |
+| Poco contenido | 47 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/solicita-tu-tarjeta/corporativa.html |
+| Poco contenido | 25 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/solicita-tu-tarjeta/debito-corporativa.html |
+| Poco contenido | 49 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/solicita-tu-tarjeta/purchasing.html |
+| Poco contenido | 28 | https://www.visa.com.mx/dirija-su-negocio/pequenas-empresas/tarjetas.html |
+| Poco contenido | 56 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/tarjetas/solicita-tu-tarjeta/tarjetas-empresariales.html |
+| Poco contenido | 22 | https://www.visa.com.mx/supporting-info/account-takeover-loyalty-frud.html |
+| Poco contenido | 34 | https://www.visa.com.mx/supporting-info/bill-payments.html |
+| Poco contenido | 41 | https://www.visa.com.mx/supporting-info/e-readiness-latin2.html |
+| Poco contenido | 39 | https://www.visa.com.mx/supporting-info/ecommerce-seguridad-doble-seguridad.html |
+| Poco contenido | 52 | https://www.visa.com.mx/supporting-info/ereadiness.html |
+| Poco contenido | 47 | https://www.visa.com.mx/supporting-info/ereadiness1.html |
+| Poco contenido | 42 | https://www.visa.com.mx/supporting-info/ereadiness2.html |
+| Poco contenido | 25 | https://www.visa.com.mx/supporting-info/ereadiness3.html |
+| Poco contenido | 32 | https://www.visa.com.mx/supporting-info/reportes-de-industria.html |
+| Sin contenido | 0 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/media-kits.html |
+| Sin contenido | 0 | https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa.html |
+| Sin contenido | 0 | https://www.visa.com.mx/asociandose-con-nosotros.html |
+| Sin contenido | 0 | https://www.visa.com.mx/asociandose-con-nosotros/tecnologia-de-pago.html |
+| Sin contenido | 1 | https://www.visa.com.mx/covid-19.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/corporaciones.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/detail-news.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/news-compliance-strategy.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/news-procure-to-pay.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/novedades/news-travel-booking-tool.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/solicita-tu-tarjeta.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/corporaciones/soluciones.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/pequenas-empresas.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/pequenas-empresas/tecnologias-de-pago.html |
+| Sin contenido | 0 | https://www.visa.com.mx/dirija-su-negocio/pequenas-medianas-empresas/tarjetas/solicita-tu-tarjeta.html |
+| Sin contenido | 0 | https://www.visa.com.mx/our-purpose.html |
+| Sin contenido | 0 | https://www.visa.com.mx/services.html |
+| Sin contenido | 0 | https://www.visa.com.mx/soluciones.html |
+| Sin contenido | 0 | https://www.visa.com.mx/soluciones/commercial-solutions/knowledge-hub.html |
+| Sin contenido | 0 | https://www.visa.com.mx/soporte/pequenas-empresas.html |
+| Sin contenido | 17 | https://www.visa.com.mx/supporting-info/global-urban-mobility.html |
+| Sin contenido | 9 | https://www.visa.com.mx/supporting-info/newsroom-contactless-video.html |
+| Sin contenido | 15 | https://www.visa.com.mx/supporting-info/newsroom-how-to-tap-video.html |
+| Sin contenido | 9 | https://www.visa.com.mx/supporting-info/newsroom-visa-direct-overview.html |
+| Sin contenido | 10 | https://www.visa.com.mx/supporting-info/vca-insights-video.html |
+| Sin contenido | 16 | https://www.visa.com.mx/supporting-info/visa-direct-disbursements-gig.html |
+| Sin contenido | 12 | https://www.visa.com.mx/supporting-info/visa-direct-education-payout.html |
+| Sin contenido | 18 | https://www.visa.com.mx/supporting-info/visa-direct-ewa.html |
+| Sin contenido | 17 | https://www.visa.com.mx/supporting-info/visa-direct-insurance-claim.html |
+| Sin contenido | 10 | https://www.visa.com.mx/supporting-info/visa-direct-lending.html |
+| Sin contenido | 12 | https://www.visa.com.mx/supporting-info/visa-direct-marketplaces.html |
+| Sin contenido | 16 | https://www.visa.com.mx/supporting-info/visa-direct-merchant-settlement.html |
+| Sin contenido | 12 | https://www.visa.com.mx/supporting-info/visa-direct-payroll.html |
+| Sin contenido | 12 | https://www.visa.com.mx/supporting-info/watch-video-to-know-about-what-is-emv-3-d-secure.html |
+| Sin contenido | 10 | https://www.visa.com.mx/thank-you-page/habla-con-nosotros-pagina-de-agradecimiento.html |
+| Error 404 | 90 | https://www.visa.com.mx/common.html |
+| Error 404 | 90 | https://www.visa.com.mx/common/error.html |
